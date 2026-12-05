@@ -3,99 +3,195 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#173b68">
-<title>ශ්‍රේණිය 7 | ලක් සසුන එකලු කළ පඬිරුවන්</title>
+<title>07 ශ්‍රේණිය | අනුමාන ප්‍රශ්න පත්‍රය 01 සහ පිළිතුරු</title>
 <style>
-:root{--navy:#173b68;--blue:#3275ae;--gold:#efc85b;--ink:#26364b;--muted:#65758b;--paper:#fff;--bg:#f1f5fa;--green:#19734d;--red:#b33b43}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Sinhala",sans-serif;line-height:1.8}
-header{background:linear-gradient(130deg,#122d50,#3275ae);color:#fff;text-align:center;padding:30px 16px 25px;border-bottom:5px solid var(--gold)}
-header h1{font-size:clamp(24px,5vw,37px);line-height:1.45;margin:8px auto;max-width:850px}header p{margin:4px}
-.wrap{max-width:1000px;margin:20px auto;padding:0 14px}.card{background:var(--paper);border-radius:18px;padding:19px;margin:15px 0;box-shadow:0 5px 22px #183b6410}
-h2,h3{color:var(--navy);line-height:1.5;margin-top:0}.muted,.small{color:var(--muted);font-size:13px}
-.stats{display:flex;gap:8px;flex-wrap:wrap}.stat{background:#eaf1fa;border-radius:12px;padding:7px 11px;font-size:14px}
-.progress{height:11px;background:#e4eaf1;border-radius:20px;overflow:hidden;margin:12px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#239568,#70bd8d);transition:width .3s}
-.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.tabs button{background:#e0eaf5;color:var(--navy);flex:1 1 105px}.tabs button.active{background:var(--navy);color:#fff}
-button{border:0;border-radius:11px;padding:10px 15px;background:var(--navy);color:#fff;font:inherit;cursor:pointer}button.secondary{background:#e8eef6;color:var(--navy)}button:focus,input:focus{outline:3px solid #efc85b;outline-offset:2px}
-.lesson{display:none}.lesson.active{display:block}.lesson h2{font-size:23px}.lead{font-size:17px}.fact,.note,.warning,.story{padding:12px 15px;border-radius:11px;margin:12px 0}.fact{background:#edf8f1;border-left:4px solid #299568}.note{background:#fff7df;border-left:4px solid #efc34e}.warning{background:#f0f4fa;border-left:4px solid #7394bb;font-size:14px}.story{background:#f4f0ff;border-left:4px solid #8b70c8}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.mini{background:#f7f9fc;border:1px solid #e3eaf2;border-radius:13px;padding:12px}.mini b{color:var(--navy)}
-.q{border:1px solid #e0e7ef;padding:12px;border-radius:12px;margin:12px 0}.q label{display:block;padding:5px 4px;cursor:pointer}.q input{accent-color:var(--navy);margin-right:6px}
-.feedback{font-weight:700}.good{color:var(--green)}.bad{color:var(--red)}.result{display:none;background:#edf3fb;padding:14px;border-radius:12px;margin-top:12px}
-table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #dfe6ef;padding:9px;text-align:left;vertical-align:top}th{background:#eaf1fa;color:var(--navy)}
-ul{padding-left:24px}.pill{display:inline-block;background:#eaf1fa;color:var(--navy);border-radius:30px;padding:3px 10px;font-size:13px;margin:2px}
-footer{text-align:center;color:var(--muted);padding:24px}
-@media(max-width:560px){.card{padding:15px}.tabs button{flex:1 1 28%}header{padding:24px 12px}}
+:root{--navy:#173b68;--blue:#3275ae;--gold:#efc85b;--ink:#26364b;--muted:#65758b;--bg:#f1f5fa;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Sinhala",sans-serif;line-height:1.85}
+header{background:linear-gradient(130deg,#122d50,#3275ae);color:white;text-align:center;padding:30px 16px 25px;border-bottom:5px solid var(--gold)}
+header h1{font-size:clamp(23px,5vw,34px);line-height:1.5;margin:8px auto;max-width:900px}header p{margin:4px}
+main{max-width:1000px;margin:20px auto;padding:0 14px}.card{background:white;border-radius:17px;padding:20px;margin:15px 0;box-shadow:0 5px 22px #183b6410}
+h2,h3{color:var(--navy);line-height:1.5;margin-top:0}h2{font-size:23px}h3{font-size:19px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tabs button,button{border:0;border-radius:11px;padding:10px 15px;background:var(--navy);color:white;font:inherit;cursor:pointer}
+.tabs button{background:#e2ebf5;color:var(--navy);flex:1 1 150px}.tabs button.active{background:var(--navy);color:white}
+button.secondary{background:#e8eef6;color:var(--navy)}button:focus{outline:3px solid var(--gold);outline-offset:2px}
+.panel{display:none}.panel.active{display:block}.question{padding:12px 14px;border:1px solid #e0e7ef;border-radius:12px;margin:12px 0;background:#fff}
+.options{margin:6px 0 0 12px}.options span{display:inline-block;margin:2px 14px 2px 0}
+.answer{background:#edf8f1;border-left:4px solid #299568;padding:11px 14px;border-radius:9px;margin:9px 0}
+.note{background:#fff7df;border-left:4px solid #efc34e;padding:12px 14px;border-radius:9px;margin:12px 0}
+.muted{color:var(--muted);font-size:14px}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #dfe6ef;padding:9px;text-align:left;vertical-align:top}th{background:#eaf1fa;color:var(--navy)}
+footer{text-align:center;color:var(--muted);padding:25px}
+@media(max-width:560px){.card{padding:15px}.tabs button{flex:1 1 42%}}
+@media print{body{background:white}header{background:white;color:#111;border-bottom:2px solid #333;padding:10px}header h1,h2,h3{color:#111}.tabs,.noprint,footer{display:none!important}.card{box-shadow:none;border:0;padding:0;margin:8px 0}.panel{display:block!important}.question{break-inside:avoid}.answer{background:white;border-left:2px solid #555}}
 </style>
 </head>
 <body>
-<header><div style="font-size:38px">☸️ 📚</div><p>ශ්‍රේණිය 7 • ධර්ම පාසල</p><h1>ලක් සසුන එකලු කළ පඬිරුවන්</h1><p>විස්තරාත්මක පාඩම් සැසි 8ක් • සැසි අවසාන පරීක්ෂණ • ලකුණු 100ක අවසාන විභාගය</p></header>
-<main class="wrap">
-<section class="card">
-<h2>🌱 ඔබේ ඉගෙනුම් ගමන</h2><div class="progress"><div class="bar" id="bar"></div></div>
-<div class="stats"><span class="stat" id="done">සැසි: 0/8</span><span class="stat" id="tests">පරීක්ෂණ: 0/8</span><span class="stat" id="best">හොඳම අවසාන ලකුණු: --</span></div>
-<p class="small">ඔබේ ප්‍රගතිය මෙම උපකරණයේ බ්‍රවුසරයේ සුරැකේ. වෙනත් දුරකථනයකින් විවෘත කළ විට එම ප්‍රගතිය ස්වයංක්‍රීයව නොපෙනිය හැක.</p>
+<header>
+<div style="font-size:34px">☸️ 📚</div>
+<p>ශ්‍රී බු.ව. 2570 • දහම් පාසල් ශ්‍රේණි විභාගය • 2026</p>
+<h1>07 ශ්‍රේණිය – අනුමාන ප්‍රශ්න පත්‍රය 01</h1>
+<p>ප්‍රශ්න පත්‍රය සහ ආදර්ශ පිළිතුරු</p>
+</header>
+<main>
+<section class="card noprint">
+<h2>📘 මෙම වෙබ් පිටුව භාවිතා කරන්නේ කෙසේද?</h2>
+<p>පහත ටැබ් තෝරා මුල් ප්‍රශ්න පත්‍රය හෝ පිළිතුරු මාලාව බලන්න. මුද්‍රණය කිරීමට “මුද්‍රණය කරන්න” බොත්තම ඔබන්න.</p>
+<button onclick="window.print()">🖨️ මුද්‍රණය කරන්න</button>
+<div class="note">සටහන: පිළිතුරු මාලාව අධ්‍යයනය සඳහා සකස් කළ ආදර්ශයකි. ප්‍රශ්න පත්‍රයේ OCR/මුද්‍රණය අපැහැදිලි තැන් සහ තහවුරු කළ යුතු පිළිතුරු වෙනම සටහන් කර ඇත. විභාගයට පෙර ගුරුවරයාගේ සටහන් සමඟ සසඳන්න.</div>
 </section>
-<section class="card"><h2>🎯 මෙම පාඩමෙන් ඉගෙන ගනිමු</h2>
-<div class="grid"><div class="mini">📖 <b>දැනුම</b><br>පඬිරුවන් තිදෙනාගේ නම් සහ ශාසනික සේවාවන් හඳුනාගැනීම.</div><div class="mini">🗓️ <b>මතකය</b><br>පාඩමේ සඳහන් වැදගත් වර්ෂ හා සිදුවීම් සම්බන්ධ කිරීම.</div><div class="mini">🧠 <b>අවබෝධය</b><br>පිරිවෙන් සහ භාෂා අධ්‍යාපනයේ වැදගත්කම පැහැදිලි කිරීම.</div><div class="mini">✍️ <b>යෙදීම</b><br>කෙටි පිළිතුරු ලිවීමෙන් ඉගෙනගත් කරුණු නැවත මතක් කිරීම.</div></div></section>
-<nav class="tabs" id="tabs" aria-label="පාඩම් සැසි"></nav><div id="lessons"></div>
-<section class="card"><h2>🧾 අවසාන විභාගය — ලකුණු 100</h2><p>බහුවරණ ප්‍රශ්න 24කි. සෑම නිවැරදි පිළිතුරකටම ලකුණු 5කි. සියලු පිළිතුරු තෝරා අවසානයේ භාර දෙන්න.</p><button id="finalStart">විභාගය ආරම්භ කරන්න</button><div id="final"></div></section>
-<section class="card"><h2>📚 අවසාන පුනරීක්ෂණ සටහන</h2>
-<table><thead><tr><th>පඬිරුවාණන් වහන්සේ</th><th>මතක තබාගත යුතු කරුණු</th></tr></thead><tbody>
-<tr><td>හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි</td><td>1827 උපත • 1873 මාලිගාකන්දේ විද්‍යෝදය පිරිවෙන ආරම්භය • 1911 අපවත්වීම</td></tr>
-<tr><td>රත්මලානේ ශ්‍රී ධර්මාරාම ස්වාමීන් වහන්සේ</td><td>වයස 14දී සිංහල, පාලි, සංස්කෘත භාෂා දැන සිටීම • 1887දී විද්‍යාලංකාර පිරිවෙනේ පරිවේණාධිපති වීම • භාෂා හා ව්‍යාකරණ සේවය</td></tr>
-<tr><td>වස්කඩුවේ ශ්‍රී සුභූති නාහිමි</td><td>1835 උපත • කළුතර ශ්‍රී සුමනාරාමයේ පැවිදි වීම • පාලි, සිංහල, සංස්කෘත ඉගෙනීම • ‘රාජගුරු’ නාමය • මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කරවීම</td></tr>
-</tbody></table>
-<div class="warning">මෙම වෙබ් පාඩම ඔබ ලබාදුන් ඡායාරූපවලින් කියවිය හැකි කරුණු සහ දැනට සකස් කර ඇති සටහන් පුළුල් කර සකස් කර ඇත. පොතේ නොපැහැදිලි කොටස් තිබූ බැවින්, විශේෂයෙන්ම නම්, වර්ෂ සහ විස්තර ඔබේ පාඩම් පොත/ගුරුතුමා හෝ ගුරුතුමිය සමඟ සසඳා තහවුරු කරගන්න.</div>
+<nav class="tabs noprint">
+<button class="active" onclick="show('paper',this)">ප්‍රශ්න පත්‍රය</button>
+<button onclick="show('answers',this)">පිළිතුරු මාලාව</button>
+<button onclick="show('notes',this)">සටහන්</button>
+</nav>
+<section id="paper" class="panel active">
+<div class="card">
+<h2>උපදෙස්</h2>
+<ul>
+<li>(I) කොටසේ ප්‍රශ්න සියල්ලටම පිළිතුරු සපයන්න. (ලකුණු 02 × 20 = 40)</li>
+<li>(II) කොටසේ ප්‍රශ්න 05 න් 03 කට පිළිතුරු සපයන්න. (ලකුණු 12 × 3 = 36)</li>
+<li>(III) කොටසේ ප්‍රශ්න 03 න් 02 කට පිළිතුරු සපයන්න. (ලකුණු 12 × 2 = 24)</li>
+</ul>
+<p><b>කාලය:</b> පැය 1 ½</p>
+</div>
+<div class="card">
+<h2>(I) කොටස</h2>
+<h3>01. පහත සඳහන් ප්‍රකාශ නිවැරදි නම් (✓) ද, වැරදි නම් (✗) ද යොදන්න.</h3>
+<div class="question">i. බුදු සසුනේ පළමු ධර්ම දූත පිරිස හැට නමකින් සමන්විත විය.</div>
+<div class="question">ii. රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ ‘සුගත’ නම් වෙති.</div>
+<div class="question">iii. මෛත්‍රී භාවනාවෙන් ලැබෙන ආනිසංස එකොළහක් මෙත්තානිසංස සූත්‍රයෙහි ඇතුළත් වේ.</div>
+<div class="question">iv. තෙවන ධර්ම සංගායනාව පැවැත්වූයේ ධර්මාශෝක රජතුමාගේ අනුග්‍රහයෙනි.</div>
+<div class="question">v. හිරි හා ඔත්තප්ප යන ධර්ම දෙක බුදුරජාණන් වහන්සේ විසින් ‘ලෝකපාල ධර්ම’ ලෙස හඳුන්වා දී ඇත.</div>
+<h3>02. A කොටසේ වාක්‍යවලට ගැළපෙන පිළිතුරු B කොටසින් තෝරා අංකය ලියන්න.</h3>
+<table><tr><th>A කොටස</th><th>B කොටස</th></tr>
+<tr><td>i. තෙරුවන් සරණ ගිය ප්‍රථම උපාසකයා වූයේ …</td><td>1. චුල්ලන්තේවාසික<br>2. මහා කාශ්‍යප හිමි<br>3. බරණැස් සිටුතුමා</td></tr>
+<tr><td>ii. මිය ගිය මීයකු විකුණා ධනවතකු බවට පත් වූ තරුණයා …</td><td>ඉහත විකල්ප අතරින් ගැළපෙන නම තෝරන්න.</td></tr>
+<tr><td>iii. කෝට්ටේ යුගයේ රචිත ලෝවැඩ සඟරාවේ කතුවරයා …</td><td>5. විදගම මෛත්‍රී හිමි</td></tr>
+<tr><td>iv. ආනන්ද තෙරණුවන්ගේ උපසම්පදා ගුරුවරයා වූයේ …</td><td>4. (මුල් පිටපතේ B විකල්පය අපැහැදිලිය)</td></tr>
+<tr><td>v. කෙටියෙන් කිවහොත් පංච උපාදානස්කන්ධයම දුකකි …</td><td>4. සංඛිත්තේන පඤ්චුපාදානක්ඛන්ධා දුක්ඛා</td></tr></table>
+<h3>03. පහත සඳහන් කෙටි ප්‍රශ්න සඳහා නිවැරදි පිළිතුරට යටින් ඉරක් අඳින්න.</h3>
+<div class="question"><b>(01) බුදු සසුනට පූජා කරන ලද ප්‍රථම ආරාමය කුමක්ද?</b><div class="options"> (i) ජේතවනාරාමය <span>(ii) වේළුවනාරාමය</span> <span>(iii) පූර්වාරාමය</span> <span>(iv) අශෝකාරාමය</span></div></div>
+<div class="question"><b>(02) “හැම ගුණයෙන් නඳ – සම වැඩි සතකු ඇම සඳ” යන බුදුගුණාලංකාර කවියෙන් විස්තර වන බුදු ගුණය කුමක්ද?</b><div class="options">(i) අරහං <span>(ii) සුගත</span> <span>(iii) අනුත්තර</span> <span>(iv) පුරිසදම්මසාරථී</span></div></div>
+<div class="question"><b>(03) “චිත්තේන සංකිලිට්ඨේන…” යන්නෙහි අර්ථය වන්නේ,</b><div class="options">(i) පිරිසිදු සිත නිසා මිනිසා පිරිසිදු වේ. <span>(ii) අපිරිසිදු සිත නිසා මිනිසාද අපිරිසිදු වේ.</span> <span>(iii) සිත දියුණු කිරීම භාවනාවයි.</span> <span>(iv) සිත එකඟ කළ යුතුය.</span></div></div>
+<div class="question"><b>(04) පහත සඳහන් අකුසල් අතරින් කයින් සිදුවන අකුසලය කුමක්ද?</b><div class="options">(i) මුසාවාදය <span>(ii) අභිධ්‍යාව</span> <span>(iii) අදින්නාදානය</span> <span>(iv) ව්‍යාපාදය</span></div></div>
+<div class="question"><b>(05) ‘පතිරූප දේස වාසෝ’ යන මංගල කරුණෙහි අදහස වන්නේ,</b><div class="options">(i) පිදිය යුත්තන් පිදීම <span>(ii) සුදුසු ප්‍රදේශයක වාසය කිරීම</span> <span>(iii) පෙර කළ පින් ඇති බව</span> <span>(iv) බහුශ්‍රැත බව</span></div></div>
+<div class="question"><b>(06) ශ්‍රී දළදා වහන්සේ ලක්දිවට වැඩම කරවන විට මෙරට පාලකයා වූයේ කවුරුන්ද?</b><div class="options">(i) දෙවනපෑතිස් රජු <span>(ii) කිත්සිරිමෙවන් රජු</span> <span>(iii) දුටුගැමුණු රජු</span> <span>(iv) වළගම්බා රජු</span></div></div>
+<div class="question"><b>(07) විද්‍යෝදය පිරිවෙන ආරම්භ කරන ලද්දේ කවුරුන් විසින්ද?</b><div class="options">(i) රත්මලානේ ශ්‍රී ධර්මාරාම නාහිමි <span>(ii) වස්කඩුවේ ශ්‍රී සුභූති නාහිමි</span> <span>(iii) හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි</span> <span>(iv) මිගෙට්ටුවත්තේ ගුණානන්ද හිමි</span></div></div>
+<div class="question"><b>(08) ‘කාතර’ යන පාලි වචනයේ නිවැරදි තේරුම වන්නේ,</b><div class="options">(i) තරගම යන්නයි <span>(ii) බැගෑපත් වෙනවා යන්නයි</span> <span>(iii) කෙළවර වන බව</span> <span>(iv) ඇසිපිය නොහෙළන බව</span></div></div>
+<div class="question"><b>(09) පාලි භාෂාවේ මුළු අක්ෂර සංඛ්‍යාව කොපමණද?</b><div class="options">(i) 33 කි <span>(ii) 08 කි</span> <span>(iii) 41 කි</span> <span>(iv) 54 කි</span></div></div>
+<div class="question"><b>(10) ලෝකෝත්තර සිත් ගණන කීයද?</b><div class="options">(i) 54 කි <span>(ii) 15 කි</span> <span>(iii) 12 කි</span> <span>(iv) 08 කි</span></div></div>
+</div>
+<div class="card">
+<h2>(II) කොටස</h2><p class="muted">ප්‍රශ්න 05 න් 03 කට පමණක් පිළිතුරු සපයන්න.</p>
+<h3>01. හිස්තැන් පුරවන්න.</h3>
+<div class="question">i. චරථ භික්ඛවේ චාරිකං බහුජන හිතාය ………………………………………</div>
+<div class="question">ii. උරුවේල කාශ්‍යප ඇතුළු තුන්බෑ ජටිලයන් රහත් වූයේ ……………………… සූත්‍රය ඇසීමෙනි.</div>
+<div class="question">iii. රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ ……………………… නම් වන සේක.</div>
+<div class="question">iv. මනසින් සිදුවන අකුසල් තුන නම් අභිධ්‍යාව, ව්‍යාපාදය හා ……………………… වේ.</div>
+<div class="question">v. වළගම්බා රජතුමා ත්‍රිපිටකය ග්‍රන්ථාරූඪ කරන ලද්දේ ……………………… විහාරයේදීය.</div>
+<div class="question">vi. කඨින පූජෝත්සවය පැවැත්විය හැක්කේ වප් පුර පසළොස්වක පොහොය හා ……………………… පොහොය අතර කාලයේය.</div>
+<h3>02. බුදුගුණ</h3>
+<div class="question">i. ‘අරහං’ බුදු ගුණයට අදාළ අර්ථ 3 නම් කරන්න. (ලකුණු 03)</div>
+<div class="question">ii. ‘පුරිසදම්මසාරථී’ බුදු ගුණය කෙටියෙන් පැහැදිලි කරන්න. (ලකුණු 04)</div>
+<div class="question">iii. බුදුගුණ සිහිපත් කිරීමෙන් දහම් පාසල් ශිෂ්‍යයකුට ලැබෙන යහපත උදාහරණ ඇසුරෙන් පැහැදිලි කරන්න. (ලකුණු 05)</div>
+<h3>03. ආනාපානසති භාවනාව</h3>
+<div class="question">i. ආනාපානසති භාවනාව වැඩීමේදී ශිෂ්‍යයින් හා ශිෂ්‍යාවන් හිඳගත යුතු ඉරියව් දෙක නම් කරන්න. (ලකුණු 03)</div>
+<div class="question">ii. භාවනා කිරීමෙන් ශිෂ්‍යයකුගේ අධ්‍යාපන කටයුතුවලට ලැබෙන ප්‍රයෝජන 2ක් පැහැදිලි කරන්න. (ලකුණු 04)</div>
+<div class="question">iii. දිනපතා භාවනාවට හුරුවීම සමාජයේ යහපැවැත්මට දායක වන ආකාරය විස්තර කරන්න. (ලකුණු 05)</div>
+<h3>04. මහා ප්‍රජාපතී ගෝතමී තෙරණිය</h3>
+<div class="question">i. මහා ප්‍රජාපතී ගෝතමී තෙරණිය බුදු සසුනෙහි පැවිද්ද ලබා ගැනීමට පිළිගත් ධර්ම කොටස කුමක්ද? (ලකුණු 03)</div>
+<div class="question">ii. ඇයට බුදුරජාණන් වහන්සේගෙන් ලැබුණු අග්‍ර තනතුර කුමක්ද? (ලකුණු 04)</div>
+<div class="question">iii. මහා ප්‍රජාපතී ගෝතමී තෙරණියගේ චරිතයෙන් අපට ගත හැකි ආදර්ශ 03ක් විස්තර කරන්න. (ලකුණු 05)</div>
+<h3>05. ලෝවැඩ සඟරාව</h3>
+<div class="question">i. ලෝවැඩ සඟරාවට අනුව ‘පිසුණාවාචා’ යනු කුමක්දැයි හඳුන්වන්න. (ලකුණු 03)</div>
+<div class="question">ii. එම අකුසලය ‘උරචක්‍රමාලාවකට’ උපමා කර ඇත්තේ ඇයි? (ලකුණු 04)</div>
+<div class="question">iii. යහපත් වචන භාවිත කිරීම (සුභාසිතා ච යා වාචා) පාසල් දරුවකුගේ දියුණුවට හේතු වන ආකාරය පැහැදිලි කරන්න. (ලකුණු 05)</div>
+</div>
+<div class="card">
+<h2>(III) කොටස</h2><p class="muted">ප්‍රශ්න 03 න් 02 කට පමණක් පිළිතුරු සපයන්න.</p>
+<h3>01. පාලි භාෂාව</h3>
+<p><b>(I) පහත සඳහන් පාලි වාක්‍ය සිංහලට නඟන්න.</b></p>
+<div class="question">i. දුතියම්පි ධම්මං සරණං ගච්ඡාමි.</div><div class="question">ii. කො සීලං රක්ඛති.</div><div class="question">iii. සද්ධාය සම්පදිත්තෙන – දීපෙන තමධංසිනො.</div>
+<p><b>(II) පහත සඳහන් වාක්‍ය පාලිට නඟන්න.</b></p>
+<div class="question">i. මම පන්සලට යමි.</div><div class="question">ii. බොරු කීමෙන් වැළකීමේ සිල් පදය මම සමාදන් වෙමි.</div><div class="question">iii. අපි සුවඳ මලින් වෙහෙර වහන්සේ පුදමු.</div>
+<h3>02. අභිධර්මය</h3>
+<div class="question">i. අභිධර්මයට අනුව ‘සිත’ හඳුන්වන පාලි නාමය කුමක්ද?</div>
+<div class="question">ii. භූමි වශයෙන් සිත් බෙදෙන ප්‍රධාන කොටස් 4 නම් කරන්න.</div>
+<div class="question">iii. කාමාවචර අකුසල් සිත් 12 බෙදෙන ප්‍රධාන කොටස් 3 නම් කරන්න.</div>
+<div class="question">iv. ‘සෝමනස්ස සහගත’ යන්නෙහි අර්ථය කුමක්ද?</div>
+<div class="question">v. මහග්ගත සිත් යටතට ගැනෙන සිත් වර්ග දෙක නම් කරන්න.</div>
+<div class="question">vi. සකදාගාමී පුද්ගලයාගේ ස්වභාවය කෙටියෙන් ලියන්න.</div>
+<h3>03. සදාචාරය</h3>
+<div class="question">i. සදාචාරියා පුස්තකය පවත්වාගෙන යාමෙන් දහම් පාසල් දරුවකුට ලැබෙන ප්‍රයෝජන 03ක් ලියන්න.</div>
+<div class="question">ii. වැඩිහිටියන්ට සැලකීමේ සාරධර්මය ඔබ නිවසේදී ක්‍රියාවට නැංවූ අවස්ථාවක් විස්තර කරන්න.</div>
+<div class="question">iii. දහම් පාසල් සිසුන් තුළ පිරිසිදුකම හා පිළිවෙළ වර්ධනය කිරීම සඳහා ඔබ යෝජනා කරන වැඩපිළිවෙළ කෙටියෙන් දක්වන්න.</div>
+</div>
 </section>
-</main><footer>ධර්මයෙන් ජීවිතය ආලෝකමත් වේවා! ☸️</footer>
+<section id="answers" class="panel">
+<div class="card"><h2>(I) කොටස – පිළිතුරු</h2>
+<h3>01. නිවැරදි / වැරදි</h3>
+<table><tr><th>අංකය</th><th>පිළිතුර</th></tr><tr><td>i</td><td>✓</td></tr><tr><td>ii</td><td>✗</td></tr><tr><td>iii</td><td>✓</td></tr><tr><td>iv</td><td>✓</td></tr><tr><td>v</td><td>✓</td></tr></table>
+<h3>02. ගැළපීම්</h3>
+<div class="note">මෙම ප්‍රශ්නයේ මුල් PDF පිටුවේ B කොටසේ සමහර විකල්ප OCR/මුද්‍රණයෙන් පැහැදිලිව කියවිය නොහැක. එබැවින් තහවුරු නොකළ අංක අනුමාන කර නොදක්වයි. iii සඳහා ලෝවැඩ සඟරාවේ කතුවරයා විදගම මෛත්‍රී හිමි බව හඳුනාගත හැකිය. v සඳහා “සංඛිත්තේන පඤ්චුපාදානක්ඛන්ධා දුක්ඛා” යන වාක්‍යයයි.</div>
+<h3>03. බහුවරණ</h3>
+<table><tr><th>ප්‍රශ්නය</th><th>පිළිතුර</th></tr>
+<tr><td>1</td><td>(ii) වේළුවනාරාමය</td></tr><tr><td>2</td><td>(iii) අනුත්තර</td></tr><tr><td>3</td><td>(ii) අපිරිසිදු සිත නිසා මිනිසා ද අපිරිසිදු වේ.</td></tr><tr><td>4</td><td>(iii) අදින්නාදානය</td></tr><tr><td>5</td><td>(ii) සුදුසු ප්‍රදේශයක වාසය කිරීම</td></tr><tr><td>6</td><td>(ii) කිත්සිරිමෙවන් රජු</td></tr><tr><td>7</td><td>(iii) හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි</td></tr><tr><td>8</td><td>(iv) ඇසිපිය නොහෙළන බව</td></tr><tr><td>9</td><td>(iii) 41</td></tr><tr><td>10</td><td>(iv) 08</td></tr></table>
+</div>
+<div class="card"><h2>(II) කොටස – ආදර්ශ පිළිතුරු</h2>
+<h3>01. හිස්තැන්</h3>
+<div class="answer">i. බහුජන සුඛාය ලෝකානුකම්පාය අත්ථාය හිතාය සුඛාය දෙවමනුස්සානං.</div>
+<div class="answer">ii. ආදිත්තපරියාය සූත්‍රය.</div>
+<div class="answer">iii. අරහං.</div>
+<div class="answer">iv. මිථ්‍යාදෘෂ්ටිය.</div>
+<div class="answer">v. මාතලේ අළුවිහාරයේදී.</div>
+<div class="answer">vi. ඉල් පුර පසළොස්වක පොහොය.</div>
+<h3>02. බුදුගුණ</h3>
+<p><b>(i) අරහං බුදු ගුණයට අදාළ අර්ථ තුනක්:</b></p><ol><li>සියලු කෙලෙස් නැසූ බැවින්.</li><li>රහසින්වත් පව් නොකරන බැවින්.</li><li>සියලු පූජාවන්ට සුදුසු වන බැවින්.</li></ol>
+<p><b>(ii) පුරිසදම්මසාරථී:</b> දමනය කළ යුතු පුද්ගලයන් දමනය කිරීමෙහි අසමසම දක්ෂතාවක් බුදුරජාණන් වහන්සේ සතු විය. දරුණු පුද්ගලයන් පවා ධර්මයෙන් හා කරුණාවෙන් යහමඟට ගත් සේක.</p>
+<p><b>(iii) බුදුගුණ සිහි කිරීමෙන් ලැබෙන යහපත් ප්‍රතිඵල:</b></p><ol><li>සිතේ ශ්‍රද්ධාව වර්ධනය වේ.</li><li>බිය හා සැක දුරු වේ.</li><li>සිත පිරිසිදු වේ.</li><li>යහපත් ගුණධර්ම වර්ධනය වේ.</li><li>පව් කිරීමට ඇති කැමැත්ත අඩු වේ.</li></ol>
+<h3>03. ආනාපානසති භාවනාව</h3>
+<p><b>(i)</b> පද්මාසනය, අර්ධ පද්මාසනය සහ සුඛාසනය යනුවෙන් ඉරියව් තුනක් සාමාන්‍යයෙන් දක්වයි. ප්‍රශ්නයේ “දෙකක්” ලෙස තිබේ නම් පෙළපොතේ නියමිත ඉරියව් දෙක තහවුරු කරගන්න.</p>
+<p><b>(ii)</b> සිතේ එකඟතාව වැඩි වී පාඩම් හොඳින් මතක තබාගත හැකිය. අවධානය වැඩි වී ඉගෙනීමේ කටයුතු සාර්ථක කරගත හැකිය.</p>
+<p><b>(iii)</b> කෝපය හා වෛරය අඩු වේ. ඉවසීම හා කරුණාව වර්ධනය වේ. අන් අයට ගරු කිරීමට පුරුදු වේ. සාමකාමීව ජීවත් වීමට හැකි වේ. යහපත් සමාජයක් ගොඩනැඟීමට උපකාරී වේ.</p>
+<h3>04. මහා ප්‍රජාපතී ගෝතමී තෙරණිය</h3>
+<p><b>(i)</b> අෂ්ට ගරු ධර්ම පිළිගැනීමයි.</p><p><b>(ii)</b> භික්ෂුණීන් අතර අග්‍රස්ථානයක් ලැබූ තැනැත්තිය වූවාය. (විශේෂ අග්‍ර තනතුරේ නිශ්චිත පදය ගුරු සටහනෙන් තහවුරු කරන්න.)</p>
+<p><b>(iii)</b> අධිෂ්ඨානයෙන් කටයුතු කිරීම, ඉවසීමෙන් හා කැපවීමෙන් කටයුතු කිරීම, ධර්මය කෙරෙහි ශ්‍රද්ධාවෙන් කටයුතු කිරීම.</p>
+<h3>05. ලෝවැඩ සඟරාව</h3>
+<p><b>(i)</b> අනුන් අතර අසමගිය ඇති කිරීමේ අරමුණින් කේලාම් කීම පිසුණාවාචා නම් වේ.</p>
+<p><b>(ii)</b> කේලාම් කීමෙන් තමන්ටත් අනුන්ටත් දුක හා හානිය ඇති වන බැවින් එය උරචක්‍රමාලාවකට උපමා කර ඇත.</p>
+<p><b>(iii)</b> යහපත් වචන භාවිතයෙන් අන් අයගේ ගෞරවය ලැබේ, මිතුරන් අතර සමගිය වර්ධනය වේ, ගුරුවරුන්ගේ හා දෙමාපියන්ගේ ප්‍රසාදය ලැබේ, ගැටුම් අඩු වේ, යහපත් චරිතයක් ගොඩනැඟේ.</p>
+</div>
+<div class="card"><h2>(III) කොටස – ආදර්ශ පිළිතුරු</h2>
+<h3>01. පාලි භාෂාව</h3>
+<p><b>(I) පාලි වාක්‍ය සිංහලට:</b></p>
+<div class="answer">i. දුතියම්පි ධම්මං සරණං ගච්ඡාමි. – දෙවන වරටත් මම ධර්මයේ සරණ යමි.</div>
+<div class="answer">ii. කො සීලං රක්ඛති. – කවුද සිල් රකින්නේ?</div>
+<div class="answer">iii. සද්ධාය සම්පදිත්තෙන – දීපෙන තමධංසිනො. – ශ්‍රද්ධාවෙන් යුත් ප්‍රඥා නමැති පහනින් අඳුර දුරු කරති. (පාලි පද පෙළ ගුරු සටහනෙන් තහවුරු කරන්න.)</div>
+<p><b>(II) සිංහල වාක්‍ය පාලිට:</b></p>
+<div class="answer">i. අහං විහාරං ගච්ඡාමි.</div><div class="answer">ii. මුසාවාදා වේරමණී සික්ඛාපදං සමාදියාමි.</div><div class="answer">iii. මයං සුගන්ධේහි පුප්ඵේහි භගවන්තං පූජේම.</div>
+<h3>02. අභිධර්මය</h3>
+<div class="answer">i. චිත්තය.</div><div class="answer">ii. කාමාවචර, රූපාවචර, අරූපාවචර සහ ලෝකෝත්තර සිත්.</div><div class="answer">iii. ලෝභමූල සිත් 08, ද්වේෂමූල සිත් 02, මෝහමූල සිත් 02.</div><div class="answer">iv. සතුට හෙවත් සොම්නස සමඟ උපදින සිත.</div><div class="answer">v. රූපාවචර සිත් සහ අරූපාවචර සිත්.</div><div class="answer">vi. කාමරාගය හා ව්‍යාපාදය බොහෝ දුරට තුනී කළ පුද්ගලයෙකි. නැවත එක් වරක් පමණක් මනුෂ්‍ය ලෝකයට හෝ දිව්‍ය ලෝකයට පැමිණ රහත් භාවයට පත් වේ.</div>
+<h3>03. සදාචාරය</h3>
+<div class="answer"><b>(i)</b> යහපත් පුරුදු වර්ධනය වේ; විනයගරුක බව ඇති වේ; තමන්ගේ වැරදි හඳුනාගෙන නිවැරදි කරගත හැකිය.</div>
+<div class="answer"><b>(ii)</b> මම නිවසේදී දෙමාපියන්ට හා වැඩිහිටියන්ට ගරු කරමි. ඔවුන්ට අවශ්‍ය අවස්ථාවලදී උදව් කරමි. ඔවුන් කතා කරන විට හොඳින් සවන් දෙමි. ඔවුන්ගේ අවවාද පිළිපදිමි.</div>
+<div class="answer"><b>(iii)</b> දහම් පාසල පිරිසිදුව තබාගැනීම, කසළ නිසි ස්ථානවලට දැමීම, පිරිසිදු ඇඳුමින් පැමිණීම, පන්ති කාමර පිළිවෙළට තබාගැනීම සහ පිරිසිදුකම පිළිබඳ දැනුවත් කිරීමේ වැඩසටහන් පැවැත්වීම.</div>
+</div>
+</section>
+<section id="notes" class="panel">
+<div class="card">
+<h2>⚠️ පරීක්ෂා කළ යුතු කරුණු</h2>
+<ul>
+<li>II කොටසේ 02 ගැළපීම් ප්‍රශ්නයේ මුල් B කොටසේ විකල්ප කිහිපයක් PDF කියවීමේදී පැහැදිලි නොවූ බැවින් අනුමාන අංක ලබා දී නැත.</li>
+<li>ආනාපානසති ප්‍රශ්නයේ (i) උපප්‍රශ්නයේ ලකුණු හා “ඉරියව් දෙක” යන වචන පෙළපොත සමඟ සසඳන්න.</li>
+<li>මහා ප්‍රජාපතී ගෝතමී තෙරණියට අදාළ අග්‍ර තනතුරේ නිශ්චිත පදය ගුරු සටහනෙන් තහවුරු කරන්න.</li>
+<li>පාලි වාක්‍යවල අක්ෂර/පද OCR මඟින් වෙනස් වී තිබිය හැකි බැවින් පාලි පෙළ ගුරුතුමා/ගුරුතුමිය සමඟ පරීක්ෂා කරන්න.</li>
+<li>මෙම පිළිතුරු ආදර්ශ පිළිතුරු වන අතර, ලකුණු ලබාදීමේදී ගුරුවරයාගේ පිළිතුරු ක්‍රමය අනුව වචන වෙනස් විය හැකිය.</li>
+</ul>
+<p class="muted">මුල් ප්‍රශ්න පත්‍රයේ සංවිධානය සහ මාතෘකා අනුව සකස් කරන ලදී. නොපැහැදිලි තැන් සඟවා නොතබා මෙහි සටහන් කර ඇත.</p>
+</div>
+</section>
+</main>
+<footer>ධර්මයෙන් ජීවිතය ආලෝකමත් වේවා! ☸️</footer>
 <script>
-const S=[
-{title:"1. පාඩමට හැඳින්වීම",intro:"ශ්‍රී ලංකාවේ බුදු දහම පරම්පරාවෙන් පරම්පරාවට රැකගෙන පැමිණීමට භික්ෂූන් වහන්සේලා, ගිහි උපාසක උපාසිකාවන් සහ ගුරුවරුන් විශාල දායකත්වයක් ලබා දී තිබේ. ඒ අතර ධර්මය පිළිබඳ ගැඹුරු දැනුමක් තිබූ පඬි භික්ෂූන් වහන්සේලාට විශේෂ ස්ථානයක් හිමි වේ.",sections:[["පඬිරුවන් යනු කවුද?","පඬිරුවාණන් යනු යම් විෂයයක් පිළිබඳ පුළුල් දැනුමක්, අවබෝධයක් සහ ඉගැන්වීමේ හැකියාවක් ඇති උගත් පුද්ගලයෙකි. මෙම පාඩමේදී බුදු සසුන හා අධ්‍යාපනය වෙනුවෙන් සේවය කළ ප්‍රකට හිමිවරුන් තිදෙනෙකු පිළිබඳව ඉගෙන ගනිමු."],["ඔවුන්ගේ සේවය වැදගත් වූයේ ඇයි?","ධර්මය ඉගැන්වීම, පිරිවෙන් අධ්‍යාපනය පවත්වාගෙන යාම, පාලි හා සංස්කෘත වැනි භාෂා අධ්‍යයනය සහ සිංහල සාහිත්‍යය හා ව්‍යාකරණය පෝෂණය කිරීම වැනි කාර්යයන් නිසා බෞද්ධ දැනුම රැකගැනීමට හැකි විය."]],facts:["හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි","රත්මලානේ ශ්‍රී ධර්මාරාම ස්වාමීන් වහන්සේ","වස්කඩුවේ ශ්‍රී සුභූති නාහිමි"],remember:"මෙම පාඩමේ ප්‍රධාන හිමිවරුන් තිදෙනාගේ නම් මුලින්ම නිවැරදිව මතක තබාගන්න.",qs:[0,1,2]},
-{title:"2. හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි",intro:"හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි ශ්‍රී ලංකාවේ බෞද්ධ අධ්‍යාපනයේ දියුණුවට වැදගත් සේවයක් කළ පඬිවරයෙකි. උන්වහන්සේගේ ජීවිතයේ වැදගත් වර්ෂ තුනක් මෙම පාඩමේදී මතක තබාගත යුතුය.",sections:[["උපත සහ ජීවිතය","පාඩම් පිටුව අනුව උන්වහන්සේ 1827 ජනවාරි 20 දින හික්කඩුවේ හෙට්ටිගොඩ ගමේ උපත ලැබූහ."],["විද්‍යෝදය පිරිවෙන","1873 වර්ෂයේදී මාලිගාකන්දේ විද්‍යෝදය පිරිවෙන ආරම්භ කිරීම උන්වහන්සේගේ ප්‍රධාන සේවාවකි. පිරිවෙනක් යනු භික්ෂූන් වහන්සේලාට සහ අනෙකුත් සිසුන්ට ධර්මය හා ශාස්ත්‍රීය විෂයයන් ඉගෙනීමට උපකාර වන අධ්‍යාපන ආයතනයකි."],["අපවත්වීම","උන්වහන්සේ 1911 වර්ෂයේ අපවත් වූහ. එබැවින් 1827, 1873 සහ 1911 යන වර්ෂ පිළිවෙළින් උපත, පිරිවෙන ආරම්භය සහ අපවත්වීම ලෙස මතක තබාගන්න."]],facts:["1827 — උපත","1873 — මාලිගාකන්දේ විද්‍යෝදය පිරිවෙන ආරම්භය","1911 — අපවත්වීම"],remember:"මතක උපක්‍රමය: 1827 → 1873 → 1911. මැද වර්ෂය විද්‍යෝදය පිරිවෙන සමඟ සම්බන්ධ කරන්න.",qs:[3,4,5]},
-{title:"3. විද්‍යෝදය පිරිවෙනේ වැදගත්කම",intro:"පිරිවෙන් අධ්‍යාපනය ශ්‍රී ලංකාවේ බෞද්ධ හා ශාස්ත්‍රීය දැනුම පවත්වාගෙන යාමට උපකාරී වූ වැදගත් අධ්‍යාපන ක්‍රමයකි. මාලිගාකන්දේ විද්‍යෝදය පිරිවෙන ආරම්භ කිරීම ශ්‍රී සුමංගල නාහිමියන්ගේ සේවය අතර ප්‍රධාන තැනක් ගනී.",sections:[["පිරිවෙනකින් සිදුවන කාර්යය","පිරිවෙනකදී ධර්මය, පාලි, සංස්කෘත, සිංහල භාෂාව සහ වෙනත් ශාස්ත්‍රීය විෂයයන් ඉගෙනීමට අවස්ථා ලැබේ. එමගින් දැනුම ඇති ගුරුවරුන් හා ධර්ම දේශකයන් බිහිවීමට දායකත්වයක් ලැබේ."],["විද්‍යෝදය පිරිවෙන","මෙම පාඩමේ සඳහන් පරිදි හික්කඩුවේ ශ්‍රී සුමංගල නාහිමියෝ 1873දී මාලිගාකන්දේ විද්‍යෝදය පිරිවෙන ආරම්භ කළහ. නම, ස්ථානය සහ වර්ෂය එකට මතක තබාගැනීම වැදගත්ය."],["අධ්‍යාපනයට ලැබුණු දායකත්වය","පිරිවෙන් මඟින් ගැඹුරු අධ්‍යයනයට, ගුරුවරුන් පුහුණු කිරීමට සහ ආගමික සාහිත්‍යය පවත්වාගෙන යාමට අවකාශය සැලසුණි. ඒ නිසා පිරිවෙන් යනු දැනුම පරම්පරාවෙන් පරම්පරාවට ගෙන යන මධ්‍යස්ථාන ලෙස සැලකිය හැකිය."]],facts:["පිරිවෙනේ නම: විද්‍යෝදය","ස්ථානය: මාලිගාකන්ද","ආරම්භ කළේ: 1873දී ශ්‍රී සුමංගල නාහිමි"],remember:"ප්‍රශ්නයක ‘කොහේද?’ යන්න ඇසුවොත් මාලිගාකන්ද; ‘කුමක්ද?’ යන්න ඇසුවොත් විද්‍යෝදය යන්න මතක් කරගන්න.",qs:[6,7,8]},
-{title:"4. රත්මලානේ ශ්‍රී ධර්මාරාම හිමි",intro:"රත්මලානේ ශ්‍රී ධර්මාරාම ස්වාමීන් වහන්සේ භාෂා ශාස්ත්‍රය පිළිබඳ දක්ෂ පඬිවරයෙකු ලෙස මෙම පාඩමේ හඳුන්වා දී ඇත. විශේෂයෙන් භාෂා තුනක් පිළිබඳ දැනුම සහ විද්‍යාලංකාර පිරිවෙනේ තනතුර වැදගත් වේ.",sections:[["භාෂා දැනුම","පාඩමේ සඳහන් පරිදි වයස අවුරුදු 14 වන විට උන්වහන්සේ සිංහල, පාලි සහ සංස්කෘත භාෂා පිළිබඳ මනා දැනුමක් ලබා සිටියහ. පාඩම් පිටුවේ සඳහන් පරිදි උන්වහන්සේ 1918 මැයි 3 දින අපවත් වූහ."],["විද්‍යාලංකාර පිරිවෙන","1887 වර්ෂයේදී උන්වහන්සේ විද්‍යාලංකාර පිරිවෙනේ පරිවේණාධිපති ධුරයට පත් වූහ. පරිවේණාධිපති යනු පිරිවෙනක අධ්‍යාපන කටයුතු හා පරිපාලනය මෙහෙයවන ප්‍රධානියාය."],["මතක තබාගත යුතු දේ","වයස 14 සහ 1887 යන කරුණු දෙක වෙන් කර මතක තබාගන්න. වයස 14 සම්බන්ධ වන්නේ භාෂා දැනුමටය; 1887 සම්බන්ධ වන්නේ විද්‍යාලංකාර පිරිවෙනේ තනතුරටය."]],facts:["භාෂා: සිංහල, පාලි, සංස්කෘත","වයස: 14","1887: විද්‍යාලංකාර පිරිවෙනේ පරිවේණාධිපති"],remember:"භාෂා තුන මතකයට: සිංහල + පාලි + සංස්කෘත.",qs:[9,10,11]},
-{title:"5. ධර්මාරාම හිමියන්ගේ භාෂා ශාස්ත්‍රීය සේවය",intro:"භාෂාවක් නිවැරදිව භාවිත කිරීම සඳහා අක්ෂර, වචන, ව්‍යාකරණ සහ සාහිත්‍යය පිළිබඳ අවබෝධයක් අවශ්‍ය වේ. රත්මලානේ ශ්‍රී ධර්මාරාම හිමියන්ගේ සේවය මෙම පාඩමේදී භාෂා හා ව්‍යාකරණය සමඟ සම්බන්ධ කර දක්වා ඇත.",sections:[["අක්ෂර භාවිතය","න, ණ, ල, ළ වැනි අක්ෂර නිවැරදිව භාවිත කිරීම සිංහල ලිවීමේදී වැදගත්ය. අක්ෂරයක වෙනසක් නිසා වචනයේ අර්ථය හෝ නිවැරදි ලිවීම වෙනස් විය හැකි බැවින් ඒවා හඳුනාගැනීම අවශ්‍ය වේ."],["සිදත් සඟරාව","සිදත් සඟරාව සිංහල ව්‍යාකරණ සම්ප්‍රදාය හා සම්බන්ධ වැදගත් ග්‍රන්ථයකි. උන්වහන්සේ සිංහල භාෂාවේ න, ණ, ල, ළ අක්ෂර ව්‍යවහාරය පිළිබඳ පිරික්සුමක් කළ අතර පැරණි සිංහල ව්‍යාකරණ ග්‍රන්ථයක් වන සිදත් සඟරාවට විවරණයක් කළහ."],["සභා සම්මතය","පාඩමේ සඳහන් ‘සභා සම්මතය’ යන කරුණද උන්වහන්සේගේ ශාස්ත්‍රීය සේවාවට අයත් කර ඇත. මෙම වචනයේ නිශ්චිත අර්ථය සහ විස්තරය ඔබේ පෙළපොතේ ඇති ආකාරයටම නැවත කියවා මතක තබාගන්න."]],facts:["න / ණ / ල / ළ අක්ෂර භාවිතය","සිදත් සඟරාව පිළිබඳ විවරණ","සභා සම්මතය"],remember:"ධර්මාරාම හිමියන්ගේ ශාස්ත්‍රීය සේවය මතක් කරන විට ‘භාෂාව — ව්‍යාකරණය — සිදත් සඟරාව’ යන වචන තුන සිහි කරන්න.",qs:[12,13,14]},
-{title:"6. වස්කඩුවේ ශ්‍රී සුභූති නාහිමි",intro:"වස්කඩුවේ ශ්‍රී සුභූති නාහිමිද ලක් සසුනේ දියුණුවට දායක වූ පඬිරුවෙකි. මෙම සැසියේදී උන්වහන්සේගේ උපන් වර්ෂය සහ ශාසනික සේවය පිළිබඳ මූලික කරුණු ඉගෙන ගනිමු.",sections:[["උපත","පාඩම් පිටුව අනුව වස්කඩුවේ ශ්‍රී සුභූති නාහිමි 1835 වර්ෂයේ වස්කඩුවේ උපත ලැබූහ. කළුතර ශ්‍රී සුමනාරාම විහාරස්ථානයේදී පැවිදි වූ අතර ඉඳුරුවේ ශ්‍රී සුමංගල හිමියන්ගෙන් පාලි, සිංහල හා සංස්කෘත භාෂා ඉගෙන ගත්හ."],["ශාසනික හා ශාස්ත්‍රීය දායකත්වය","උන්වහන්සේ බුදු සසුනේ දියුණුවට සහ ශාස්ත්‍රීය කටයුතුවලට දායක වූ ප්‍රකට හිමිනමක් ලෙස හඳුන්වා දී ඇත. පඬිරුවන්ගේ සේවය යනු දැනුම තමන්ට පමණක් සීමා නොකර අන් අයටත් ප්‍රයෝජනවත් වන ලෙස යොදාගැනීමයි."],["නම නිවැරදිව මතක තබාගැනීම","වස්කඩුවේ යන ස්ථාන නාමය සහ ශ්‍රී සුභූති යන නාමය එකට මතක තබාගන්න. වෙනත් හිමිවරුන්ගේ නම් සමඟ පටලවා නොගන්න."]],facts:["නම: වස්කඩුවේ ශ්‍රී සුභූති නාහිමි","උපත: 1835","ශාසනික හා ශාස්ත්‍රීය සේවය"],remember:"1835 යනු සුභූති නාහිමියන්ගේ උපන් වර්ෂයයි.",qs:[15,16,17]},
-{title:"7. රාජගුරු නාමය සහ ශාස්ත්‍රීය සේවය",intro:"වස්කඩුවේ ශ්‍රී සුභූති නාහිමියන් පිළිබඳ පාඩමේ සඳහන් කරුණු අතර ‘රාජගුරු’ ගෞරව නාමය සහ සියම් රජයේ ආරාධනයෙන් කළ සේවයක්ද වේ.",sections:[["රාජගුරු ගෞරව නාමය","පාඩමේ සටහන් අනුව රාජකීය කුමාරයෙකු පැවිදි කිරීමෙන් පසු උන්වහන්සේට ‘රාජගුරු’ යන ගෞරව නාමය ලැබුණි. එම නාමය වස්කඩුවේ ශ්‍රී සුභූති නාහිමියන් සමඟ සම්බන්ධ කර මතක තබාගන්න."],["සියම් රජයේ ආරාධනය","සියම් රජයේ ආරාධනයෙන් මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කිරීමට උන්වහන්සේ සැලැස්වූ බව පාඩම් පිටුවේ සඳහන් වේ. පෙරදිග සංස්කෘතික උරුමය අපරදිග උගතුන්ට හඳුන්වා දීමටද උන්වහන්සේ දායක වූහ."],["ඉගෙනගත් කරුණු සම්බන්ධ කරමු","‘රාජගුරු’ ගෞරව නාමය සහ මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කිරීම සුභූති නාහිමියන් සමඟ සම්බන්ධ කර මතක තබාගන්න. අවසාන විභාගයේදී පුද්ගලයා හඳුනාගැනීමේ ප්‍රශ්න ලෙස මේවා පැමිණිය හැකිය."]],facts:["‘රාජගුරු’ ගෞරව නාමය","මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කරවීම","පෙරදිග සංස්කෘතික උරුමය අපරදිග උගතුන්ට හඳුන්වාදීම"],remember:"සුභූති හිමි = 1835 + රාජගුරු + මහ පිරිත් පොත සියම් බසින් මුද්‍රණය.",qs:[18,19,20]},
-{title:"8. සම්පූර්ණ පාඩම නැවත මතක් කරමු",intro:"අවසාන සැසියේදී පඬිරුවන් තිදෙනාගේ නම්, ඔවුන් කළ සේවාවන් සහ වැදගත් වර්ෂ එකට සම්බන්ධ කරමු. එක් එක් කරුණ නිවැරදි හිමිනම සමඟ සම්බන්ධ කිරීමෙන් පාඩම හොඳින් මතක තබාගත හැකිය.",sections:[["හිමිවරුන් හා සේවාවන්","ශ්‍රී සුමංගල නාහිමි — විද්‍යෝදය පිරිවෙන. ශ්‍රී ධර්මාරාම හිමි — භාෂා ශාස්ත්‍රය සහ විද්‍යාලංකාර පිරිවෙන. ශ්‍රී සුභූති නාහිමි — රාජගුරු නාමය සහ මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කරවීම."],["වර්ෂ මතක තබාගැනීම","1827 සහ 1911 ශ්‍රී සුමංගල නාහිමියන්ගේ ජීවිතයේ වර්ෂ වේ. 1873 විද්‍යෝදය පිරිවෙන ආරම්භයයි. 1887 ධර්මාරාම හිමියන්ගේ තනතුරට පත්වීමයි. 1835 සුභූති නාහිමියන්ගේ උපතයි."],["විභාගයට සූදානම් වීම","පළමුව නම් තුන මතක තබාගන්න. ඉන්පසු එක් එක් හිමිනමට අදාළ ස්ථානය, වර්ෂය සහ සේවාව සම්බන්ධ කරන්න. වැරදුණු කෙටි පරීක්ෂණ නැවත කර අවසාන විභාගයට යන්න."]],facts:["සුමංගල — විද්‍යෝදය — 1873","ධර්මාරාම — භාෂා තුන — 1887","සුභූති — රාජගුරු — මහ පිරිත් පොත"],remember:"නම → සේවය → වර්ෂය යන පිළිවෙළට සියලු කරුණු නැවත කියවන්න.",qs:[21,22,23]}
-];
-const BANK=[
-["හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි උපත ලැබුවේ කුමන වර්ෂයේද?",["1827","1835","1873","1887"],0],
-["විද්‍යෝදය පිරිවෙන ආරම්භ කළේ කවුද?",["ශ්‍රී සුභූති හිමි","ශ්‍රී සුමංගල හිමි","ශ්‍රී ධර්මාරාම හිමි","වෙනත් හිමිනමක්"],1],
-["විද්‍යෝදය පිරිවෙන ආරම්භ කළ වර්ෂය කුමක්ද?",["1887","1911","1873","1835"],2],
-["ශ්‍රී සුමංගල නාහිමි අපවත් වූයේ කුමන වර්ෂයේද?",["1911","1827","1835","1873"],0],
-["විද්‍යෝදය පිරිවෙන පිහිටි ස්ථානය කුමක්ද?",["කැලණිය","මාලිගාකන්ද","රත්මලාන","වස්කඩුව"],1],
-["පිරිවෙනක ප්‍රධාන අධ්‍යාපන කාර්යයක් වන්නේ කුමක්ද?",["ක්‍රීඩා තරග පමණක් පැවැත්වීම","වෙළඳාම ඉගැන්වීම","ධර්මය හා ශාස්ත්‍රීය විෂයයන් ඉගැන්වීම","ගමන් සංවිධානය කිරීම"],2],
-["වයස 14දී භාෂා තුනක් දැන සිටියේ කවුද?",["ශ්‍රී ධර්මාරාම හිමි","ශ්‍රී සුමංගල හිමි","ශ්‍රී සුභූති හිමි","කිසිවෙක් නොවේ"],0],
-["එම භාෂා තුන කුමක්ද?",["දෙමළ, ඉංග්‍රීසි, ලතින්","සිංහල, පාලි, සංස්කෘත","සිංහල, දෙමළ, ප්‍රංශ","පාලි, චීන, ඉංග්‍රීසි"],1],
-["ධර්මාරාම හිමි 1887දී පත්වූයේ කුමන තනතුරටද?",["විද්‍යෝදය ආචාර්ය","රාජගුරු","විද්‍යාලංකාර පිරිවෙනේ පරිවේණාධිපති","ග්‍රන්ථකරු"],2],
-["පරිවේණාධිපති යනු කවුද?",["පිරිවෙනේ ප්‍රධානියා","ගමක ප්‍රධානියා","වෙළඳසැල් හිමියා","නැව් නියමුවා"],0],
-["ධර්මාරාම හිමියන්ගේ සේවය සම්බන්ධ වන්නේ කුමකටද?",["කෘෂිකර්මයට පමණක්","භාෂා හා ව්‍යාකරණයට","නැව් තැනීමට","වෛද්‍ය විද්‍යාවට"],1],
-["පාඩමේ සඳහන් අක්ෂර කණ්ඩායම කුමක්ද?",["ක/ග/ච/ජ","අ/ආ/ඇ/ඈ","න/ණ/ල/ළ","ට/ඩ/ත/ද"],2],
-["ධර්මාරාම හිමියන්ගේ සේවය සමඟ සම්බන්ධ ග්‍රන්ථය කුමක්ද?",["සිදත් සඟරාව","අමාවතුර","පූජාවලිය","ධම්මපදය"],0],
-["වස්කඩුවේ ශ්‍රී සුභූති නාහිමි උපත ලැබුවේ කුමන වර්ෂයේද?",["1827","1835","1873","1911"],1],
-["‘රාජගුරු’ ගෞරව නාමය ලැබුවේ කවුද?",["ශ්‍රී සුමංගල හිමි","ශ්‍රී ධර්මාරාම හිමි","ශ්‍රී සුභූති හිමි","කිසිවෙක් නොවේ"],2],
-["මහ පිරිත් පොත සියම් බසින් මුද්‍රණය කිරීමට සැලැස්වූයේ කවුද?",["ශ්‍රී සුභූති හිමි","ශ්‍රී සුමංගල හිමි","ශ්‍රී ධර්මාරාම හිමි","කිසිවෙක් නොවේ"],0],
-["1827 වර්ෂය සම්බන්ධ වන්නේ කා සමඟද?",["ශ්‍රී සුභූති හිමි","ශ්‍රී සුමංගල හිමි","ශ්‍රී ධර්මාරාම හිමි","විද්‍යෝදය පිරිවෙන"],1],
-["1873 වර්ෂය සම්බන්ධ වන්නේ කුමකටද?",["විද්‍යාලංකාර පත්වීම","සුභූති හිමි උපත","විද්‍යෝදය පිරිවෙන ආරම්භය","සුමංගල හිමි අපවත්වීම"],2],
-["1887 වර්ෂය සම්බන්ධ වන්නේ කුමකටද?",["ධර්මාරාම හිමි පරිවේණාධිපති වීම","සුමංගල හිමි උපත","සුභූති හිමි උපත","විද්‍යෝදය ආරම්භය"],0],
-["පහත නිවැරදි සම්බන්ධය කුමක්ද?",["සුභූති — මහ පිරිත් පොත","සුමංගල — විද්‍යෝදය","ධර්මාරාම — රාජගුරු","සුමංගල — පානදුරාවාදය"],1],
-["පහත භාෂා තුන දැන සිටියේ කවුද?",["ශ්‍රී සුභූති හිමි","ශ්‍රී සුමංගල හිමි","ශ්‍රී ධර්මාරාම හිමි","කිසිවෙක් නොවේ"],2],
-["රත්මලානේ ශ්‍රී ධර්මාරාම හිමි අපවත් වූ දිනය කුමක්ද?",["1911 අප්‍රේල් 12","1918 මැයි 3","1835 ජනවාරි 20","1873 මැයි 3"],1],
-["‘රාජගුරු’ ගෞරව නාමය සම්බන්ධ වන්නේ කා සමඟද?",["ශ්‍රී සුමංගල හිමි","ශ්‍රී සුභූති හිමි","ශ්‍රී ධර්මාරාම හිමි","කිසිවෙක් නොවේ"],1],
-["මෙම පාඩමේ ප්‍රධාන පඬිරුවන් ගණන කීයද?",["එක් අයෙකි","දෙදෙනෙකි","තිදෙනෙකි","පස්දෙනෙකි"],2]
-];
-let state;try{state=JSON.parse(localStorage.getItem("dhamma21_v2")||"null")}catch(e){state=null}
-if(!state){let old={};try{old=JSON.parse(localStorage.getItem("dhamma21")||"{}")}catch(e){}state={done:old.done||[],tests:old.tests||{},best:old.best??null}}
-function save(){localStorage.setItem("dhamma21_v2",JSON.stringify(state));stats()}
-function stats(){document.getElementById("done").textContent="සැසි: "+state.done.length+"/8";document.getElementById("tests").textContent="පරීක්ෂණ: "+Object.keys(state.tests).length+"/8";document.getElementById("best").textContent="හොඳම අවසාන ලකුණු: "+(state.best===null?"--":state.best+"/100");document.getElementById("bar").style.width=(state.done.length/8*100)+"%"}
-const tabs=document.getElementById("tabs"),lessons=document.getElementById("lessons");
-S.forEach((s,i)=>{let b=document.createElement("button");b.textContent="සැසිය "+(i+1);b.onclick=()=>show(i);tabs.append(b);let el=document.createElement("section");el.className="card lesson";el.id="lesson"+i;
-el.innerHTML='<h2>'+s.title+'</h2><p class="lead">'+s.intro+'</p>'+s.sections.map((x,j)=>'<div class="story"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>').join("")+'<div class="fact"><b>⭐ මතක තබාගත යුතු කරුණු</b><ul>'+s.facts.map(x=>'<li>'+x+'</li>').join("")+'</ul></div><div class="note">💡 <b>මතක උපක්‍රමය:</b> '+s.remember+'</div><h3>✏️ සැසි පරීක්ෂණය — ලකුණු 15</h3><p class="small">ප්‍රශ්න 3යි. නිවැරදි පිළිතුරකට ලකුණු 5යි.</p><div id="quiz'+i+'"></div><button onclick="mark('+i+')">පිළිතුරු භාර දෙන්න</button> <button class="secondary" onclick="complete('+i+')">සැසිය සම්පූර්ණයි ✓</button><div class="result" id="res'+i+'"></div>';lessons.append(el)});
-function show(i){document.querySelectorAll(".lesson").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active"));document.getElementById("lesson"+i).classList.add("active");tabs.children[i].classList.add("active");window.scrollTo({top:tabs.offsetTop-8,behavior:"smooth"})}
-S.forEach((s,i)=>{document.getElementById("quiz"+i).innerHTML=s.qs.map((id,j)=>{let q=BANK[id];return '<div class="q"><b>'+(j+1)+'. '+q[0]+'</b>'+q[1].map((o,k)=>'<label><input type="radio" name="s'+i+'q'+j+'" value="'+k+'"> '+o+'</label>').join("")+'</div>'}).join("")});
-function mark(i){let score=0,review=[];S[i].qs.forEach((id,j)=>{let q=BANK[id],v=document.querySelector('input[name="s'+i+'q'+j+'"]:checked'),ok=v&&Number(v.value)===q[2];if(ok)score+=5;review.push('<div class="'+(ok?"good":"bad")+'">'+(ok?"✓ නිවැරදියි":"✗ නැවත ඉගෙනගන්න")+' — නිවැරදි පිළිතුර: '+q[1][q[2]]+'</div>')});state.tests[i]=score;save();let r=document.getElementById("res"+i);r.style.display="block";r.innerHTML='<b>ඔබේ ලකුණු: '+score+'/15</b>'+review.join("")+(score===15?'<p class="good">විශිෂ්ටයි! සියලු පිළිතුරු නිවැරදියි.</p>':'<p>වැරදුණු කරුණු නැවත කියවා පරීක්ෂණය යළි කරන්න.</p>')}
-function complete(i){if(!state.done.includes(i))state.done.push(i);save();document.getElementById("res"+i).style.display="block";document.getElementById("res"+i).innerHTML+='<p class="good">සැසිය සම්පූර්ණ කළා. ඊළඟ සැසියට යා හැකිය.</p>'}
-function buildFinal(){let area=document.getElementById("final");area.innerHTML=BANK.map((q,j)=>'<div class="q"><b>'+(j+1)+'. '+q[0]+'</b>'+q[1].map((o,k)=>'<label><input type="radio" name="f'+j+'" value="'+k+'"> '+o+'</label>').join("")+'</div>').join("")+'<button onclick="gradeFinal()">අවසාන පිළිතුරු භාර දෙන්න</button><div class="result" id="finalResult"></div>'}
-function gradeFinal(){let correct=0,review=[];BANK.forEach((q,j)=>{let v=document.querySelector('input[name="f'+j+'"]:checked'),ok=v&&Number(v.value)===q[2];if(ok)correct++;review.push('<div class="'+(ok?"good":"bad")+'">'+(j+1)+'. '+(ok?"නිවැරදියි":"වැරදියි / පිළිතුර: "+q[1][q[2]])+'</div>')});let score=Math.round(correct*100/BANK.length);state.best=Math.max(state.best||0,score);save();let r=document.getElementById("finalResult");r.style.display="block";r.innerHTML='<h3>ඔබේ ප්‍රතිඵලය: '+score+'/100</h3><p>'+(score>=80?"ඉතා හොඳයි!":score>=50?"හොඳ උත්සාහයක්. නැවත පුනරීක්ෂණය කරන්න.":"පාඩම් සැසි නැවත කියවා උත්සාහ කරන්න.")+'</p>'+review.join("")}
-document.getElementById("finalStart").onclick=()=>{if(!document.getElementById("final").innerHTML)buildFinal();document.getElementById("final").scrollIntoView({behavior:"smooth"})};
-stats();show(0);
-</script></body></html>
+function show(id,btn){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo({top:document.querySelector('.tabs').offsetTop-8,behavior:'smooth'});}
+</script>
+</body></html>
