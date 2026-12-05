@@ -1,197 +1,74 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="si">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#173b68">
-<title>07 ශ්‍රේණිය | අනුමාන ප්‍රශ්න පත්‍රය 01 සහ පිළිතුරු</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7 ශ්‍රේණිය - ධර්ම පාසල් මාර්ගගත ප්‍රශ්න පත්‍රය</title>
 <style>
-:root{--navy:#173b68;--blue:#3275ae;--gold:#efc85b;--ink:#26364b;--muted:#65758b;--bg:#f1f5fa;--paper:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Sinhala",sans-serif;line-height:1.85}
-header{background:linear-gradient(130deg,#122d50,#3275ae);color:white;text-align:center;padding:30px 16px 25px;border-bottom:5px solid var(--gold)}
-header h1{font-size:clamp(23px,5vw,34px);line-height:1.5;margin:8px auto;max-width:900px}header p{margin:4px}
-main{max-width:1000px;margin:20px auto;padding:0 14px}.card{background:white;border-radius:17px;padding:20px;margin:15px 0;box-shadow:0 5px 22px #183b6410}
-h2,h3{color:var(--navy);line-height:1.5;margin-top:0}h2{font-size:23px}h3{font-size:19px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tabs button,button{border:0;border-radius:11px;padding:10px 15px;background:var(--navy);color:white;font:inherit;cursor:pointer}
-.tabs button{background:#e2ebf5;color:var(--navy);flex:1 1 150px}.tabs button.active{background:var(--navy);color:white}
-button.secondary{background:#e8eef6;color:var(--navy)}button:focus{outline:3px solid var(--gold);outline-offset:2px}
-.panel{display:none}.panel.active{display:block}.question{padding:12px 14px;border:1px solid #e0e7ef;border-radius:12px;margin:12px 0;background:#fff}
-.options{margin:6px 0 0 12px}.options span{display:inline-block;margin:2px 14px 2px 0}
-.answer{background:#edf8f1;border-left:4px solid #299568;padding:11px 14px;border-radius:9px;margin:9px 0}
-.note{background:#fff7df;border-left:4px solid #efc34e;padding:12px 14px;border-radius:9px;margin:12px 0}
-.muted{color:var(--muted);font-size:14px}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #dfe6ef;padding:9px;text-align:left;vertical-align:top}th{background:#eaf1fa;color:var(--navy)}
-footer{text-align:center;color:var(--muted);padding:25px}
-@media(max-width:560px){.card{padding:15px}.tabs button{flex:1 1 42%}}
-@media print{body{background:white}header{background:white;color:#111;border-bottom:2px solid #333;padding:10px}header h1,h2,h3{color:#111}.tabs,.noprint,footer{display:none!important}.card{box-shadow:none;border:0;padding:0;margin:8px 0}.panel{display:block!important}.question{break-inside:avoid}.answer{background:white;border-left:2px solid #555}}
-</style>
-</head>
+:root{--ink:#20304a;--blue:#2356a8;--gold:#e5a52c;--paper:#fff;--bg:#f2f5fb;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Sinhala","Iskoola Pota",sans-serif;line-height:1.75}
+header{background:linear-gradient(130deg,#173c78,#3979c9);color:white;padding:30px 18px;text-align:center}
+header h1{font-size:clamp(23px,4vw,34px);margin:0 0 8px}header p{margin:4px}
+main{max-width:920px;margin:22px auto;padding:0 14px}.panel,.question{background:white;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 5px 20px #18365b12}
+.notice{border-left:5px solid var(--gold);background:#fff8e8;padding:12px 15px;border-radius:8px}
+h2{color:var(--blue);margin:5px 0 12px;font-size:22px}.qtitle{font-weight:700;margin-bottom:8px}.options{display:grid;gap:7px;margin-top:9px}
+label.option{display:flex;gap:9px;align-items:flex-start;padding:8px 10px;border:1px solid #dce4f0;border-radius:9px;cursor:pointer}
+input[type=radio]{margin-top:8px;accent-color:var(--blue)}input[type=text],textarea{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff}
+textarea{min-height:92px;resize:vertical}.sub{color:var(--muted);font-size:14px}
+button{border:0;border-radius:11px;background:var(--blue);color:white;font:inherit;font-weight:700;padding:12px 20px;cursor:pointer;margin:8px 7px 8px 0}
+button.secondary{background:#e7edf7;color:var(--ink)}button:disabled{opacity:.5}
+#result{display:none}.score{font-size:28px;font-weight:800;color:#17643c}.correct{border-color:#65ad83!important;background:#effaf2!important}.wrong{border-color:#df7777!important;background:#fff2f2!important}
+.answer{font-size:14px;color:#17643c;margin-top:6px;font-weight:700}.footer{text-align:center;color:var(--muted);padding:22px}
+@media print{header{background:white;color:black}button,.notice{display:none}.panel,.question{box-shadow:none;break-inside:avoid}}
+</style></head>
 <body>
-<header>
-<div style="font-size:34px">☸️ 📚</div>
-<p>ශ්‍රී බු.ව. 2570 • දහම් පාසල් ශ්‍රේණි විභාගය • 2026</p>
-<h1>07 ශ්‍රේණිය – අනුමාන ප්‍රශ්න පත්‍රය 01</h1>
-<p>ප්‍රශ්න පත්‍රය සහ ආදර්ශ පිළිතුරු</p>
-</header>
+<header><h1>ශ්‍රේණිය 07 - ධර්ම පාසල් විභාගය</h1><p>2026 ආදර්ශ අනුමාන ප්‍රශ්න පත්‍රය - 01</p><p>කාලය: පැය 1 ½ | මුළු ලකුණු: 100</p></header>
 <main>
-<section class="card noprint">
-<h2>📘 මෙම වෙබ් පිටුව භාවිතා කරන්නේ කෙසේද?</h2>
-<p>පහත ටැබ් තෝරා මුල් ප්‍රශ්න පත්‍රය හෝ පිළිතුරු මාලාව බලන්න. මුද්‍රණය කිරීමට “මුද්‍රණය කරන්න” බොත්තම ඔබන්න.</p>
-<button onclick="window.print()">🖨️ මුද්‍රණය කරන්න</button>
-<div class="note">සටහන: පිළිතුරු මාලාව අධ්‍යයනය සඳහා සකස් කළ ආදර්ශයකි. ප්‍රශ්න පත්‍රයේ OCR/මුද්‍රණය අපැහැදිලි තැන් සහ තහවුරු කළ යුතු පිළිතුරු වෙනම සටහන් කර ඇත. විභාගයට පෙර ගුරුවරයාගේ සටහන් සමඟ සසඳන්න.</div>
+<section class="panel"><h2>විභාග උපදෙස්</h2><div class="notice">I කොටසේ ප්‍රශ්න සියල්ලට පිළිතුරු සපයන්න. II කොටසේ ප්‍රශ්න 5 න් 3 කටත්, III කොටසේ ප්‍රශ්න 3 න් 2 කටත් පිළිතුරු සපයන්න. අවසානයේ “පිළිතුරු භාර දෙන්න” ඔබන්න.</div>
+<p>නම: <input id="student" type="text" placeholder="ඔබේ නම"></p><p class="sub">I කොටසේ තෝරාගැනීම් සහ ගැළපීම් පමණක් ස්වයංක්‍රීයව ලකුණු කරයි. ලිඛිත පිළිතුරු ගුරුවරයෙකු විසින් පරීක්ෂා කළ යුතුය.</p></section>
+<form id="exam">
+<section class="panel"><h2>I කොටස - ලකුණු 40</h2><p class="sub">01. නිවැරදි නම් ✓ ද, වැරදි නම් ✗ ද තෝරන්න. (ලකුණු 10)</p>
+<div id="tf"></div><hr><p class="sub">02. A කොටස B කොටස සමඟ ගළපන්න. (ලකුණු 10)</p><div id="match"></div><hr><p class="sub">03. නිවැරදි පිළිතුර තෝරන්න. (ලකුණු 20)</p><div id="mcq"></div></section>
+<section class="panel"><h2>II කොටස - ලකුණු 36</h2><p>ප්‍රශ්න 5 න් 3 කට පමණක් පිළිතුරු සපයන්න. එක් ප්‍රශ්නයකට ලකුණු 12 බැගින්.</p>
+<div class="question"><div class="qtitle">01. හිස්තැන් පුරවන්න. (ලකුණු 12)</div>
+<p>1. චරථ භික්ඛවේ චාරිකං බහුජන හිතාය …<textarea name="fill0" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>2. උරුවෙල් කාශ්‍යප ඇතුළු තුන්බෑ ජටිලයන් රහත් වූයේ __________ සූත්‍රය ඇසීමෙනි.<textarea name="fill1" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>3. රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ __________ නම් වේ.<textarea name="fill2" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>4. මනසින් සිදුවන අකුසල් තුන නම් අභිධ්‍යාව, ව්‍යාපාදය හා __________ ය.<textarea name="fill3" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>5. වළගම්බා රජතුමා ත්‍රිපිටකය ග්‍රන්ථාරූඪ කරන ලද්දේ __________ විහාරයේදීය.<textarea name="fill4" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>6. ඨින පූජෝත්සවය පැවැත්විය හැක්කේ වප් පුර පසළොස්වක හා __________ පොහොය අතර කාලයේය.<textarea name="fill5" rows="2" placeholder="පිළිතුර ලියන්න"></textarea></p></div>
+<div class="question"><div class="qtitle">02. බුදුගුණ (ලකුණු 12)</div><p>'අරහං' බුදු ගුණයට අදාළ අර්ථ 3 නම් කරන්න.<textarea name="essay0_0" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>'පුරිසදම්මසාරථී' බුදු ගුණය කෙටියෙන් පැහැදිලි කරන්න.<textarea name="essay0_1" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>බුදුගුණ සිහිපත් කිරීමෙන් දහම් පාසල් ශිෂ්‍යයකුට ලැබෙන යහපත උදාහරණ සහිතව පැහැදිලි කරන්න.<textarea name="essay0_2" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p></div><div class="question"><div class="qtitle">03. ආනාපානසති භාවනාව (ලකුණු 12)</div><p>භාවනා කිරීමේදී හිඳගත යුතු ඉරියව් දෙකක් නම් කරන්න.<textarea name="essay1_0" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>භාවනාවෙන් ශිෂ්‍යයකුගේ අධ්‍යාපන කටයුතුවලට ලැබෙන ප්‍රයෝජන 2ක් පැහැදිලි කරන්න.<textarea name="essay1_1" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>දිනපතා භාවනාවට හුරුවීම සමාජයේ යහපැවැත්මට දායක වන ආකාරය විස්තර කරන්න.<textarea name="essay1_2" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p></div><div class="question"><div class="qtitle">04. මහා ප්‍රජාපතී ගෝතමී තෙරණිය (ලකුණු 12)</div><p>ඇය පැවිදි බව ලබා ගැනීමට පිළිගත් ධර්ම කොටස කුමක්ද?<textarea name="essay2_0" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>ඇයට බුදුරජාණන් වහන්සේගෙන් ලැබුණු අග තනතුර කුමක්ද?<textarea name="essay2_1" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>ඇයගේ චරිතයෙන් ගත හැකි ආදර්ශ 3ක් විස්තර කරන්න.<textarea name="essay2_2" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p></div><div class="question"><div class="qtitle">05. ලෝවැඩ සඟරාව (ලකුණු 12)</div><p>ලෝවැඩ සඟරාවට අනුව 'පිසුණාවාචා' යනු කුමක්ද?<textarea name="essay3_0" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>එම අකුසලය 'උරචක්‍රමාලාවට' උපමා කර ඇත්තේ ඇයි?<textarea name="essay3_1" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p><p>යහපත් වචන භාවිත කිරීම පාසල් දරුවකුගේ දියුණුවට හේතු වන ආකාරය පැහැදිලි කරන්න.<textarea name="essay3_2" placeholder="ඔබේ පිළිතුර මෙහි ලියන්න"></textarea></p></div>
 </section>
-<nav class="tabs noprint">
-<button class="active" onclick="show('paper',this)">ප්‍රශ්න පත්‍රය</button>
-<button onclick="show('answers',this)">පිළිතුරු මාලාව</button>
-<button onclick="show('notes',this)">සටහන්</button>
-</nav>
-<section id="paper" class="panel active">
-<div class="card">
-<h2>උපදෙස්</h2>
-<ul>
-<li>(I) කොටසේ ප්‍රශ්න සියල්ලටම පිළිතුරු සපයන්න. (ලකුණු 02 × 20 = 40)</li>
-<li>(II) කොටසේ ප්‍රශ්න 05 න් 03 කට පිළිතුරු සපයන්න. (ලකුණු 12 × 3 = 36)</li>
-<li>(III) කොටසේ ප්‍රශ්න 03 න් 02 කට පිළිතුරු සපයන්න. (ලකුණු 12 × 2 = 24)</li>
-</ul>
-<p><b>කාලය:</b> පැය 1 ½</p>
-</div>
-<div class="card">
-<h2>(I) කොටස</h2>
-<h3>01. පහත සඳහන් ප්‍රකාශ නිවැරදි නම් (✓) ද, වැරදි නම් (✗) ද යොදන්න.</h3>
-<div class="question">i. බුදු සසුනේ පළමු ධර්ම දූත පිරිස හැට නමකින් සමන්විත විය.</div>
-<div class="question">ii. රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ ‘සුගත’ නම් වෙති.</div>
-<div class="question">iii. මෛත්‍රී භාවනාවෙන් ලැබෙන ආනිසංස එකොළහක් මෙත්තානිසංස සූත්‍රයෙහි ඇතුළත් වේ.</div>
-<div class="question">iv. තෙවන ධර්ම සංගායනාව පැවැත්වූයේ ධර්මාශෝක රජතුමාගේ අනුග්‍රහයෙනි.</div>
-<div class="question">v. හිරි හා ඔත්තප්ප යන ධර්ම දෙක බුදුරජාණන් වහන්සේ විසින් ‘ලෝකපාල ධර්ම’ ලෙස හඳුන්වා දී ඇත.</div>
-<h3>02. A කොටසේ වාක්‍යවලට ගැළපෙන පිළිතුරු B කොටසින් තෝරා අංකය ලියන්න.</h3>
-<table><tr><th>A කොටස</th><th>B කොටස</th></tr>
-<tr><td>i. තෙරුවන් සරණ ගිය ප්‍රථම උපාසකයා වූයේ …</td><td>1. චුල්ලන්තේවාසික<br>2. මහා කාශ්‍යප හිමි<br>3. බරණැස් සිටුතුමා</td></tr>
-<tr><td>ii. මිය ගිය මීයකු විකුණා ධනවතකු බවට පත් වූ තරුණයා …</td><td>ඉහත විකල්ප අතරින් ගැළපෙන නම තෝරන්න.</td></tr>
-<tr><td>iii. කෝට්ටේ යුගයේ රචිත ලෝවැඩ සඟරාවේ කතුවරයා …</td><td>5. විදගම මෛත්‍රී හිමි</td></tr>
-<tr><td>iv. ආනන්ද තෙරණුවන්ගේ උපසම්පදා ගුරුවරයා වූයේ …</td><td>4. (මුල් පිටපතේ B විකල්පය අපැහැදිලිය)</td></tr>
-<tr><td>v. කෙටියෙන් කිවහොත් පංච උපාදානස්කන්ධයම දුකකි …</td><td>4. සංඛිත්තේන පඤ්චුපාදානක්ඛන්ධා දුක්ඛා</td></tr></table>
-<h3>03. පහත සඳහන් කෙටි ප්‍රශ්න සඳහා නිවැරදි පිළිතුරට යටින් ඉරක් අඳින්න.</h3>
-<div class="question"><b>(01) බුදු සසුනට පූජා කරන ලද ප්‍රථම ආරාමය කුමක්ද?</b><div class="options"> (i) ජේතවනාරාමය <span>(ii) වේළුවනාරාමය</span> <span>(iii) පූර්වාරාමය</span> <span>(iv) අශෝකාරාමය</span></div></div>
-<div class="question"><b>(02) “හැම ගුණයෙන් නඳ – සම වැඩි සතකු ඇම සඳ” යන බුදුගුණාලංකාර කවියෙන් විස්තර වන බුදු ගුණය කුමක්ද?</b><div class="options">(i) අරහං <span>(ii) සුගත</span> <span>(iii) අනුත්තර</span> <span>(iv) පුරිසදම්මසාරථී</span></div></div>
-<div class="question"><b>(03) “චිත්තේන සංකිලිට්ඨේන…” යන්නෙහි අර්ථය වන්නේ,</b><div class="options">(i) පිරිසිදු සිත නිසා මිනිසා පිරිසිදු වේ. <span>(ii) අපිරිසිදු සිත නිසා මිනිසාද අපිරිසිදු වේ.</span> <span>(iii) සිත දියුණු කිරීම භාවනාවයි.</span> <span>(iv) සිත එකඟ කළ යුතුය.</span></div></div>
-<div class="question"><b>(04) පහත සඳහන් අකුසල් අතරින් කයින් සිදුවන අකුසලය කුමක්ද?</b><div class="options">(i) මුසාවාදය <span>(ii) අභිධ්‍යාව</span> <span>(iii) අදින්නාදානය</span> <span>(iv) ව්‍යාපාදය</span></div></div>
-<div class="question"><b>(05) ‘පතිරූප දේස වාසෝ’ යන මංගල කරුණෙහි අදහස වන්නේ,</b><div class="options">(i) පිදිය යුත්තන් පිදීම <span>(ii) සුදුසු ප්‍රදේශයක වාසය කිරීම</span> <span>(iii) පෙර කළ පින් ඇති බව</span> <span>(iv) බහුශ්‍රැත බව</span></div></div>
-<div class="question"><b>(06) ශ්‍රී දළදා වහන්සේ ලක්දිවට වැඩම කරවන විට මෙරට පාලකයා වූයේ කවුරුන්ද?</b><div class="options">(i) දෙවනපෑතිස් රජු <span>(ii) කිත්සිරිමෙවන් රජු</span> <span>(iii) දුටුගැමුණු රජු</span> <span>(iv) වළගම්බා රජු</span></div></div>
-<div class="question"><b>(07) විද්‍යෝදය පිරිවෙන ආරම්භ කරන ලද්දේ කවුරුන් විසින්ද?</b><div class="options">(i) රත්මලානේ ශ්‍රී ධර්මාරාම නාහිමි <span>(ii) වස්කඩුවේ ශ්‍රී සුභූති නාහිමි</span> <span>(iii) හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි</span> <span>(iv) මිගෙට්ටුවත්තේ ගුණානන්ද හිමි</span></div></div>
-<div class="question"><b>(08) ‘කාතර’ යන පාලි වචනයේ නිවැරදි තේරුම වන්නේ,</b><div class="options">(i) තරගම යන්නයි <span>(ii) බැගෑපත් වෙනවා යන්නයි</span> <span>(iii) කෙළවර වන බව</span> <span>(iv) ඇසිපිය නොහෙළන බව</span></div></div>
-<div class="question"><b>(09) පාලි භාෂාවේ මුළු අක්ෂර සංඛ්‍යාව කොපමණද?</b><div class="options">(i) 33 කි <span>(ii) 08 කි</span> <span>(iii) 41 කි</span> <span>(iv) 54 කි</span></div></div>
-<div class="question"><b>(10) ලෝකෝත්තර සිත් ගණන කීයද?</b><div class="options">(i) 54 කි <span>(ii) 15 කි</span> <span>(iii) 12 කි</span> <span>(iv) 08 කි</span></div></div>
-</div>
-<div class="card">
-<h2>(II) කොටස</h2><p class="muted">ප්‍රශ්න 05 න් 03 කට පමණක් පිළිතුරු සපයන්න.</p>
-<h3>01. හිස්තැන් පුරවන්න.</h3>
-<div class="question">i. චරථ භික්ඛවේ චාරිකං බහුජන හිතාය ………………………………………</div>
-<div class="question">ii. උරුවේල කාශ්‍යප ඇතුළු තුන්බෑ ජටිලයන් රහත් වූයේ ……………………… සූත්‍රය ඇසීමෙනි.</div>
-<div class="question">iii. රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ ……………………… නම් වන සේක.</div>
-<div class="question">iv. මනසින් සිදුවන අකුසල් තුන නම් අභිධ්‍යාව, ව්‍යාපාදය හා ……………………… වේ.</div>
-<div class="question">v. වළගම්බා රජතුමා ත්‍රිපිටකය ග්‍රන්ථාරූඪ කරන ලද්දේ ……………………… විහාරයේදීය.</div>
-<div class="question">vi. කඨින පූජෝත්සවය පැවැත්විය හැක්කේ වප් පුර පසළොස්වක පොහොය හා ……………………… පොහොය අතර කාලයේය.</div>
-<h3>02. බුදුගුණ</h3>
-<div class="question">i. ‘අරහං’ බුදු ගුණයට අදාළ අර්ථ 3 නම් කරන්න. (ලකුණු 03)</div>
-<div class="question">ii. ‘පුරිසදම්මසාරථී’ බුදු ගුණය කෙටියෙන් පැහැදිලි කරන්න. (ලකුණු 04)</div>
-<div class="question">iii. බුදුගුණ සිහිපත් කිරීමෙන් දහම් පාසල් ශිෂ්‍යයකුට ලැබෙන යහපත උදාහරණ ඇසුරෙන් පැහැදිලි කරන්න. (ලකුණු 05)</div>
-<h3>03. ආනාපානසති භාවනාව</h3>
-<div class="question">i. ආනාපානසති භාවනාව වැඩීමේදී ශිෂ්‍යයින් හා ශිෂ්‍යාවන් හිඳගත යුතු ඉරියව් දෙක නම් කරන්න. (ලකුණු 03)</div>
-<div class="question">ii. භාවනා කිරීමෙන් ශිෂ්‍යයකුගේ අධ්‍යාපන කටයුතුවලට ලැබෙන ප්‍රයෝජන 2ක් පැහැදිලි කරන්න. (ලකුණු 04)</div>
-<div class="question">iii. දිනපතා භාවනාවට හුරුවීම සමාජයේ යහපැවැත්මට දායක වන ආකාරය විස්තර කරන්න. (ලකුණු 05)</div>
-<h3>04. මහා ප්‍රජාපතී ගෝතමී තෙරණිය</h3>
-<div class="question">i. මහා ප්‍රජාපතී ගෝතමී තෙරණිය බුදු සසුනෙහි පැවිද්ද ලබා ගැනීමට පිළිගත් ධර්ම කොටස කුමක්ද? (ලකුණු 03)</div>
-<div class="question">ii. ඇයට බුදුරජාණන් වහන්සේගෙන් ලැබුණු අග්‍ර තනතුර කුමක්ද? (ලකුණු 04)</div>
-<div class="question">iii. මහා ප්‍රජාපතී ගෝතමී තෙරණියගේ චරිතයෙන් අපට ගත හැකි ආදර්ශ 03ක් විස්තර කරන්න. (ලකුණු 05)</div>
-<h3>05. ලෝවැඩ සඟරාව</h3>
-<div class="question">i. ලෝවැඩ සඟරාවට අනුව ‘පිසුණාවාචා’ යනු කුමක්දැයි හඳුන්වන්න. (ලකුණු 03)</div>
-<div class="question">ii. එම අකුසලය ‘උරචක්‍රමාලාවකට’ උපමා කර ඇත්තේ ඇයි? (ලකුණු 04)</div>
-<div class="question">iii. යහපත් වචන භාවිත කිරීම (සුභාසිතා ච යා වාචා) පාසල් දරුවකුගේ දියුණුවට හේතු වන ආකාරය පැහැදිලි කරන්න. (ලකුණු 05)</div>
-</div>
-<div class="card">
-<h2>(III) කොටස</h2><p class="muted">ප්‍රශ්න 03 න් 02 කට පමණක් පිළිතුරු සපයන්න.</p>
-<h3>01. පාලි භාෂාව</h3>
-<p><b>(I) පහත සඳහන් පාලි වාක්‍ය සිංහලට නඟන්න.</b></p>
-<div class="question">i. දුතියම්පි ධම්මං සරණං ගච්ඡාමි.</div><div class="question">ii. කො සීලං රක්ඛති.</div><div class="question">iii. සද්ධාය සම්පදිත්තෙන – දීපෙන තමධංසිනො.</div>
-<p><b>(II) පහත සඳහන් වාක්‍ය පාලිට නඟන්න.</b></p>
-<div class="question">i. මම පන්සලට යමි.</div><div class="question">ii. බොරු කීමෙන් වැළකීමේ සිල් පදය මම සමාදන් වෙමි.</div><div class="question">iii. අපි සුවඳ මලින් වෙහෙර වහන්සේ පුදමු.</div>
-<h3>02. අභිධර්මය</h3>
-<div class="question">i. අභිධර්මයට අනුව ‘සිත’ හඳුන්වන පාලි නාමය කුමක්ද?</div>
-<div class="question">ii. භූමි වශයෙන් සිත් බෙදෙන ප්‍රධාන කොටස් 4 නම් කරන්න.</div>
-<div class="question">iii. කාමාවචර අකුසල් සිත් 12 බෙදෙන ප්‍රධාන කොටස් 3 නම් කරන්න.</div>
-<div class="question">iv. ‘සෝමනස්ස සහගත’ යන්නෙහි අර්ථය කුමක්ද?</div>
-<div class="question">v. මහග්ගත සිත් යටතට ගැනෙන සිත් වර්ග දෙක නම් කරන්න.</div>
-<div class="question">vi. සකදාගාමී පුද්ගලයාගේ ස්වභාවය කෙටියෙන් ලියන්න.</div>
-<h3>03. සදාචාරය</h3>
-<div class="question">i. සදාචාරියා පුස්තකය පවත්වාගෙන යාමෙන් දහම් පාසල් දරුවකුට ලැබෙන ප්‍රයෝජන 03ක් ලියන්න.</div>
-<div class="question">ii. වැඩිහිටියන්ට සැලකීමේ සාරධර්මය ඔබ නිවසේදී ක්‍රියාවට නැංවූ අවස්ථාවක් විස්තර කරන්න.</div>
-<div class="question">iii. දහම් පාසල් සිසුන් තුළ පිරිසිදුකම හා පිළිවෙළ වර්ධනය කිරීම සඳහා ඔබ යෝජනා කරන වැඩපිළිවෙළ කෙටියෙන් දක්වන්න.</div>
-</div>
-</section>
-<section id="answers" class="panel">
-<div class="card"><h2>(I) කොටස – පිළිතුරු</h2>
-<h3>01. නිවැරදි / වැරදි</h3>
-<table><tr><th>අංකය</th><th>පිළිතුර</th></tr><tr><td>i</td><td>✓</td></tr><tr><td>ii</td><td>✗</td></tr><tr><td>iii</td><td>✓</td></tr><tr><td>iv</td><td>✓</td></tr><tr><td>v</td><td>✓</td></tr></table>
-<h3>02. ගැළපීම්</h3>
-<div class="note">මෙම ප්‍රශ්නයේ මුල් PDF පිටුවේ B කොටසේ සමහර විකල්ප OCR/මුද්‍රණයෙන් පැහැදිලිව කියවිය නොහැක. එබැවින් තහවුරු නොකළ අංක අනුමාන කර නොදක්වයි. iii සඳහා ලෝවැඩ සඟරාවේ කතුවරයා විදගම මෛත්‍රී හිමි බව හඳුනාගත හැකිය. v සඳහා “සංඛිත්තේන පඤ්චුපාදානක්ඛන්ධා දුක්ඛා” යන වාක්‍යයයි.</div>
-<h3>03. බහුවරණ</h3>
-<table><tr><th>ප්‍රශ්නය</th><th>පිළිතුර</th></tr>
-<tr><td>1</td><td>(ii) වේළුවනාරාමය</td></tr><tr><td>2</td><td>(iii) අනුත්තර</td></tr><tr><td>3</td><td>(ii) අපිරිසිදු සිත නිසා මිනිසා ද අපිරිසිදු වේ.</td></tr><tr><td>4</td><td>(iii) අදින්නාදානය</td></tr><tr><td>5</td><td>(ii) සුදුසු ප්‍රදේශයක වාසය කිරීම</td></tr><tr><td>6</td><td>(ii) කිත්සිරිමෙවන් රජු</td></tr><tr><td>7</td><td>(iii) හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි</td></tr><tr><td>8</td><td>(iv) ඇසිපිය නොහෙළන බව</td></tr><tr><td>9</td><td>(iii) 41</td></tr><tr><td>10</td><td>(iv) 08</td></tr></table>
-</div>
-<div class="card"><h2>(II) කොටස – ආදර්ශ පිළිතුරු</h2>
-<h3>01. හිස්තැන්</h3>
-<div class="answer">i. බහුජන සුඛාය ලෝකානුකම්පාය අත්ථාය හිතාය සුඛාය දෙවමනුස්සානං.</div>
-<div class="answer">ii. ආදිත්තපරියාය සූත්‍රය.</div>
-<div class="answer">iii. අරහං.</div>
-<div class="answer">iv. මිථ්‍යාදෘෂ්ටිය.</div>
-<div class="answer">v. මාතලේ අළුවිහාරයේදී.</div>
-<div class="answer">vi. ඉල් පුර පසළොස්වක පොහොය.</div>
-<h3>02. බුදුගුණ</h3>
-<p><b>(i) අරහං බුදු ගුණයට අදාළ අර්ථ තුනක්:</b></p><ol><li>සියලු කෙලෙස් නැසූ බැවින්.</li><li>රහසින්වත් පව් නොකරන බැවින්.</li><li>සියලු පූජාවන්ට සුදුසු වන බැවින්.</li></ol>
-<p><b>(ii) පුරිසදම්මසාරථී:</b> දමනය කළ යුතු පුද්ගලයන් දමනය කිරීමෙහි අසමසම දක්ෂතාවක් බුදුරජාණන් වහන්සේ සතු විය. දරුණු පුද්ගලයන් පවා ධර්මයෙන් හා කරුණාවෙන් යහමඟට ගත් සේක.</p>
-<p><b>(iii) බුදුගුණ සිහි කිරීමෙන් ලැබෙන යහපත් ප්‍රතිඵල:</b></p><ol><li>සිතේ ශ්‍රද්ධාව වර්ධනය වේ.</li><li>බිය හා සැක දුරු වේ.</li><li>සිත පිරිසිදු වේ.</li><li>යහපත් ගුණධර්ම වර්ධනය වේ.</li><li>පව් කිරීමට ඇති කැමැත්ත අඩු වේ.</li></ol>
-<h3>03. ආනාපානසති භාවනාව</h3>
-<p><b>(i)</b> පද්මාසනය, අර්ධ පද්මාසනය සහ සුඛාසනය යනුවෙන් ඉරියව් තුනක් සාමාන්‍යයෙන් දක්වයි. ප්‍රශ්නයේ “දෙකක්” ලෙස තිබේ නම් පෙළපොතේ නියමිත ඉරියව් දෙක තහවුරු කරගන්න.</p>
-<p><b>(ii)</b> සිතේ එකඟතාව වැඩි වී පාඩම් හොඳින් මතක තබාගත හැකිය. අවධානය වැඩි වී ඉගෙනීමේ කටයුතු සාර්ථක කරගත හැකිය.</p>
-<p><b>(iii)</b> කෝපය හා වෛරය අඩු වේ. ඉවසීම හා කරුණාව වර්ධනය වේ. අන් අයට ගරු කිරීමට පුරුදු වේ. සාමකාමීව ජීවත් වීමට හැකි වේ. යහපත් සමාජයක් ගොඩනැඟීමට උපකාරී වේ.</p>
-<h3>04. මහා ප්‍රජාපතී ගෝතමී තෙරණිය</h3>
-<p><b>(i)</b> අෂ්ට ගරු ධර්ම පිළිගැනීමයි.</p><p><b>(ii)</b> භික්ෂුණීන් අතර අග්‍රස්ථානයක් ලැබූ තැනැත්තිය වූවාය. (විශේෂ අග්‍ර තනතුරේ නිශ්චිත පදය ගුරු සටහනෙන් තහවුරු කරන්න.)</p>
-<p><b>(iii)</b> අධිෂ්ඨානයෙන් කටයුතු කිරීම, ඉවසීමෙන් හා කැපවීමෙන් කටයුතු කිරීම, ධර්මය කෙරෙහි ශ්‍රද්ධාවෙන් කටයුතු කිරීම.</p>
-<h3>05. ලෝවැඩ සඟරාව</h3>
-<p><b>(i)</b> අනුන් අතර අසමගිය ඇති කිරීමේ අරමුණින් කේලාම් කීම පිසුණාවාචා නම් වේ.</p>
-<p><b>(ii)</b> කේලාම් කීමෙන් තමන්ටත් අනුන්ටත් දුක හා හානිය ඇති වන බැවින් එය උරචක්‍රමාලාවකට උපමා කර ඇත.</p>
-<p><b>(iii)</b> යහපත් වචන භාවිතයෙන් අන් අයගේ ගෞරවය ලැබේ, මිතුරන් අතර සමගිය වර්ධනය වේ, ගුරුවරුන්ගේ හා දෙමාපියන්ගේ ප්‍රසාදය ලැබේ, ගැටුම් අඩු වේ, යහපත් චරිතයක් ගොඩනැඟේ.</p>
-</div>
-<div class="card"><h2>(III) කොටස – ආදර්ශ පිළිතුරු</h2>
-<h3>01. පාලි භාෂාව</h3>
-<p><b>(I) පාලි වාක්‍ය සිංහලට:</b></p>
-<div class="answer">i. දුතියම්පි ධම්මං සරණං ගච්ඡාමි. – දෙවන වරටත් මම ධර්මයේ සරණ යමි.</div>
-<div class="answer">ii. කො සීලං රක්ඛති. – කවුද සිල් රකින්නේ?</div>
-<div class="answer">iii. සද්ධාය සම්පදිත්තෙන – දීපෙන තමධංසිනො. – ශ්‍රද්ධාවෙන් යුත් ප්‍රඥා නමැති පහනින් අඳුර දුරු කරති. (පාලි පද පෙළ ගුරු සටහනෙන් තහවුරු කරන්න.)</div>
-<p><b>(II) සිංහල වාක්‍ය පාලිට:</b></p>
-<div class="answer">i. අහං විහාරං ගච්ඡාමි.</div><div class="answer">ii. මුසාවාදා වේරමණී සික්ඛාපදං සමාදියාමි.</div><div class="answer">iii. මයං සුගන්ධේහි පුප්ඵේහි භගවන්තං පූජේම.</div>
-<h3>02. අභිධර්මය</h3>
-<div class="answer">i. චිත්තය.</div><div class="answer">ii. කාමාවචර, රූපාවචර, අරූපාවචර සහ ලෝකෝත්තර සිත්.</div><div class="answer">iii. ලෝභමූල සිත් 08, ද්වේෂමූල සිත් 02, මෝහමූල සිත් 02.</div><div class="answer">iv. සතුට හෙවත් සොම්නස සමඟ උපදින සිත.</div><div class="answer">v. රූපාවචර සිත් සහ අරූපාවචර සිත්.</div><div class="answer">vi. කාමරාගය හා ව්‍යාපාදය බොහෝ දුරට තුනී කළ පුද්ගලයෙකි. නැවත එක් වරක් පමණක් මනුෂ්‍ය ලෝකයට හෝ දිව්‍ය ලෝකයට පැමිණ රහත් භාවයට පත් වේ.</div>
-<h3>03. සදාචාරය</h3>
-<div class="answer"><b>(i)</b> යහපත් පුරුදු වර්ධනය වේ; විනයගරුක බව ඇති වේ; තමන්ගේ වැරදි හඳුනාගෙන නිවැරදි කරගත හැකිය.</div>
-<div class="answer"><b>(ii)</b> මම නිවසේදී දෙමාපියන්ට හා වැඩිහිටියන්ට ගරු කරමි. ඔවුන්ට අවශ්‍ය අවස්ථාවලදී උදව් කරමි. ඔවුන් කතා කරන විට හොඳින් සවන් දෙමි. ඔවුන්ගේ අවවාද පිළිපදිමි.</div>
-<div class="answer"><b>(iii)</b> දහම් පාසල පිරිසිදුව තබාගැනීම, කසළ නිසි ස්ථානවලට දැමීම, පිරිසිදු ඇඳුමින් පැමිණීම, පන්ති කාමර පිළිවෙළට තබාගැනීම සහ පිරිසිදුකම පිළිබඳ දැනුවත් කිරීමේ වැඩසටහන් පැවැත්වීම.</div>
-</div>
-</section>
-<section id="notes" class="panel">
-<div class="card">
-<h2>⚠️ පරීක්ෂා කළ යුතු කරුණු</h2>
-<ul>
-<li>II කොටසේ 02 ගැළපීම් ප්‍රශ්නයේ මුල් B කොටසේ විකල්ප කිහිපයක් PDF කියවීමේදී පැහැදිලි නොවූ බැවින් අනුමාන අංක ලබා දී නැත.</li>
-<li>ආනාපානසති ප්‍රශ්නයේ (i) උපප්‍රශ්නයේ ලකුණු හා “ඉරියව් දෙක” යන වචන පෙළපොත සමඟ සසඳන්න.</li>
-<li>මහා ප්‍රජාපතී ගෝතමී තෙරණියට අදාළ අග්‍ර තනතුරේ නිශ්චිත පදය ගුරු සටහනෙන් තහවුරු කරන්න.</li>
-<li>පාලි වාක්‍යවල අක්ෂර/පද OCR මඟින් වෙනස් වී තිබිය හැකි බැවින් පාලි පෙළ ගුරුතුමා/ගුරුතුමිය සමඟ පරීක්ෂා කරන්න.</li>
-<li>මෙම පිළිතුරු ආදර්ශ පිළිතුරු වන අතර, ලකුණු ලබාදීමේදී ගුරුවරයාගේ පිළිතුරු ක්‍රමය අනුව වචන වෙනස් විය හැකිය.</li>
-</ul>
-<p class="muted">මුල් ප්‍රශ්න පත්‍රයේ සංවිධානය සහ මාතෘකා අනුව සකස් කරන ලදී. නොපැහැදිලි තැන් සඟවා නොතබා මෙහි සටහන් කර ඇත.</p>
-</div>
-</section>
-</main>
-<footer>ධර්මයෙන් ජීවිතය ආලෝකමත් වේවා! ☸️</footer>
+<section class="panel"><h2>III කොටස - ලකුණු 24</h2><p>ප්‍රශ්න 3 න් 2 කට පමණක් පිළිතුරු සපයන්න. එක් ප්‍රශ්නයකට ලකුණු 12 බැගින්.</p>
+<div class="question"><div class="qtitle">01. පාලි භාෂාව (ලකුණු 12)</div><p>පහත පාලි වාක්‍ය සිංහලට නඟන්න:</p><p>දුතියම්පි ධම්මං සරණං ගච්ඡාමි.<textarea name="pali1_0" placeholder="සිංහල අර්ථය"></textarea></p><p>සබ්බේ සත්තා භවන්තු සුඛිතත්තා.<textarea name="pali1_1" placeholder="සිංහල අර්ථය"></textarea></p><p>සද්ධාය සම්පදිත්තේන - දීපේන තමධංසිනා<textarea name="pali1_2" placeholder="සිංහල අර්ථය"></textarea></p><p>පහත වාක්‍ය පාලිට නඟන්න:</p><p>මම පන්සලට යමි.<textarea name="pali2_0" placeholder="පාලි පරිවර්තනය"></textarea></p><p>බොරු කීමෙන් වැළකීමේ සිල් පදය මම රකිමි.<textarea name="pali2_1" placeholder="පාලි පරිවර්තනය"></textarea></p><p>අපි සුවඳ මලින් වෙහෙර වහන්සේ පුදමු.<textarea name="pali2_2" placeholder="පාලි පරිවර්තනය"></textarea></p></div>
+<div class="question"><div class="qtitle">02. අභිධර්මය (ලකුණු 12)</div><p>1. අභිධර්මයට අනුව 'සිත' හඳුන්වන පාලි නාමය කුමක්ද?<textarea name="abhi0" placeholder="පිළිතුර ලියන්න"></textarea></p><p>2. භූමි වශයෙන් සිත් බෙදෙන ප්‍රධාන කොටස් 4 නම් කරන්න.<textarea name="abhi1" placeholder="පිළිතුර ලියන්න"></textarea></p><p>3. කාමාවචර අකුසල් සිත් 12 බෙදෙන ප්‍රධාන කොටස් 3 නම් කරන්න.<textarea name="abhi2" placeholder="පිළිතුර ලියන්න"></textarea></p><p>4. 'සෝමනස්ස සහගත' යන්නෙහි අර්ථය කුමක්ද?<textarea name="abhi3" placeholder="පිළිතුර ලියන්න"></textarea></p><p>5. මහග්ගත සිත් යටතට ගැනෙන සිත් වර්ග දෙක නම් කරන්න.<textarea name="abhi4" placeholder="පිළිතුර ලියන්න"></textarea></p><p>6. දාගාමී පුද්ගලයාගේ ස්වභාවය කෙටියෙන් ලියන්න.<textarea name="abhi5" placeholder="පිළිතුර ලියන්න"></textarea></p></div>
+<div class="question"><div class="qtitle">03. යහපත් හැසිරීම (ලකුණු 12)</div><p>සාධුචර්යා පුස්තකය පවත්වාගෙන යාමෙන් දහම් පාසල් දරුවකුට ලැබෙන ප්‍රයෝජන 3ක් ලියන්න.<textarea name="conduct0" placeholder="පිළිතුර ලියන්න"></textarea></p><p>වැඩිහිටියන්ට සැලකීමේ සාරධර්මය ඔබ නිවසේදී ක්‍රියාවට නැංවූ අවස්ථාවක් විස්තර කරන්න.<textarea name="conduct1" placeholder="පිළිතුර ලියන්න"></textarea></p><p>දහම් පාසල් සිසුන් තුළ පිරිසිදු මනස හා පිළිවෙළ වර්ධනය කිරීම සඳහා ඔබ යෝජනා කරන වැඩපිළිවෙළ කෙටියෙන් දක්වන්න.<textarea name="conduct2" placeholder="පිළිතුර ලියන්න"></textarea></p></div></section>
+<div class="panel"><button type="submit">පිළිතුරු භාර දෙන්න</button><button type="button" class="secondary" onclick="window.print()">මුද්‍රණය කරන්න</button><button type="reset" class="secondary" onclick="document.getElementById('result').style.display='none'">නැවත ආරම්භ කරන්න</button></div>
+</form>
+<section id="result" class="panel"><h2>ඔබේ ප්‍රතිඵලය</h2><div class="score" id="score"></div><p id="feedback"></p><div id="review"></div><p class="sub">මෙය ස්වයංක්‍රීයව ලකුණු කළ I කොටස පමණි. II සහ III කොටස් ගුරුවරයෙකු විසින් පරීක්ෂා කළ යුතුය. ඔබේ පිළිතුරු මෙම උපාංගයේ බ්‍රවුසරය තුළ පමණක් පවතී; ගුරුවරයාට ස්වයංක්‍රීයව නොයැවේ.</p></section>
+<div class="footer">ශ්‍රේණිය 07 ධර්ම පාසල් මාර්ගගත ප්‍රශ්න පත්‍රය</div></main>
 <script>
-function show(id,btn){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo({top:document.querySelector('.tabs').offsetTop-8,behavior:'smooth'});}
-</script>
-</body></html>
+const tfQ=[
+["බුදු සසුනේ පළමු ධර්මදූත පිරිස හැට නමකින් සමන්විත විය.",true],
+["රහසින්වත් පව් නොකරන බැවින් බුදුරජාණන් වහන්සේ 'සුගත' නම් වෙති.",false],
+["මෛත්‍රී භාවනාවේ ආනිසංස එකොළහ මෙත්තානිසංස සූත්‍රයේ ඇතුළත් වේ.",true],
+["තෙවන ධර්ම සංගායනාව පැවැත්වූයේ කාලාශෝක රජුගේ අනුග්‍රහයෙනි.",false],
+["හිරි සහ ඔත්තප්ප යන ධර්ම දෙක ලෝකපාල ධර්ම ලෙස හඳුන්වයි.",true]
+];
+const matchQ=[["ථෙරුවන් සරණ ගිය ප්‍රථම උපාසකයා","චුල්ලන්තේවාසි",1],["මියගිය මීයෙකු විකුණා ධනවතකු වූ තරුණයා","බරණැස් සිටුතුමා",3],["කෝට්ටේ යුගයේ රචිත ලෝවැඩ සඟරාවේ කතුවරයා","වීදාගම මෛත්‍රීය මාහිමි",5],["ආනන්ද තෙරුන්ගේ උපසම්පදා ගුරුවරයා","මහා කාශ්‍යප හිමි",2],["පංච උපාදානස්කන්ධය දුක බව කෙටියෙන්","සංඛිත්තේන පඤ්චුපාදානක්ඛන්ධා දුක්ඛා",4]];
+const mcq=[
+["බුදු සසුනට පූජා කරන ලද ප්‍රථම ආරාමය කුමක්ද?",["ජේතවනාරාමය","වේළුවනාරාමය","පූර්වාරාමය","අශෝකාරාමය"],1],
+["'හැම ගුණයෙන් නඳ - සම වැඩි සතකු ඇම සඳ' කවියෙන් විස්තර වන බුදු ගුණය කුමක්ද?",["අරහං","සුගත","අනුත්තර","පුරිසදම්මසාරථී"],3],
+["'චිත්තේන සංකිලිට්ඨේන…' යන්නෙහි අදහස කුමක්ද?",["අපිරිසිදු සිත නිසා මිනිසා අපිරිසිදු වේ","පිරිසිදු සිත නිසා මිනිසා පිරිසිදු වේ","සිත දියුණු කිරීම භාවනාවයි","සිත එක් අරමුණක තැබිය යුතුය"],0],
+["කයින් සිදුවන අකුසලය කුමක්ද?",["මුසාවාදය","අභිධ්‍යාව","අදින්නාදානය","ව්‍යාපාදය"],2],
+["'පතිරූප දේස වාසෝ' මංගල කරුණේ අදහස කුමක්ද?",["පිදිය යුත්තන් පිදීම","සුදුසු ප්‍රදේශයක විසීම","පෙර කළ පින් ඇති බව","බහුශ්‍රැත බව"],1],
+["ශ්‍රී දළදා වහන්සේ මෙරටට වැඩම කරන විට පාලකයා වූයේ කවුද?",["දේවානම්පියතිස්ස රජු","කිත්සිරිමෙවන් රජු","දුටුගැමුණු රජු","වළගම්බා රජු"],1],
+["විද්‍යෝදය පිරිවෙන ආරම්භ කරන ලද්දේ කවුරුන් විසින්ද?",["රත්මලානේ ශ්‍රී ධර්මාරාම නාහිමි","වස්කඩුවේ ශ්‍රී සුභූති නාහිමි","හික්කඩුවේ ශ්‍රී සුමංගල නාහිමි","මොහොට්ටිවත්තේ ගුණානන්ද හිමි"],2],
+["'කාතර' පාලි වචනයේ අර්ථය කුමක්ද?",["තරගය","බැගෑපත් වීම","කෙලවන බව","ඇසිපිය නොහෙළන බව"],1],
+["පාලි භාෂාවේ මුළු අක්ෂර සංඛ්‍යාව කොපමණද?",["33","08","41","54"],2],
+["ලෝකෝත්තර සිත් ගණන කීයද?",["54","15","12","08"],3]
+];
+function render(){document.getElementById('tf').innerHTML=tfQ.map((q,i)=>'<div class="question" id="tfbox'+i+'"><div class="qtitle">'+(i+1)+'. '+q[0]+'</div><div class="options"><label class="option"><input required type="radio" name="tf'+i+'" value="true"> ✓ නිවැරදියි</label><label class="option"><input type="radio" name="tf'+i+'" value="false"> ✗ වැරදියි</label></div></div>').join('');
+document.getElementById('match').innerHTML=matchQ.map((q,i)=>'<div class="question" id="mbox'+i+'"><div class="qtitle">'+(i+1)+'. '+q[0]+'</div><select required name="match'+i+'" style="width:100%;padding:10px;border:1px solid #ccd6e4;border-radius:8px;font:inherit"><option value="">පිළිතුර තෝරන්න</option>'+matchQ.map((o,j)=>'<option value="'+(j+1)+'">'+(j+1)+'. '+o[1]+'</option>').join('')+'</select></div>').join('');
+document.getElementById('mcq').innerHTML=mcq.map((q,i)=>'<div class="question" id="mcbox'+i+'"><div class="qtitle">'+(i+1)+'. '+q[0]+'</div><div class="options">'+q[1].map((o,j)=>'<label class="option"><input required type="radio" name="mc'+i+'" value="'+j+'"> '+String.fromCharCode(105+j)+'. '+o+'</label>').join('')+'</div></div>').join('')}
+render();
+document.getElementById('exam').addEventListener('submit',e=>{e.preventDefault();let score=0,review='';
+tfQ.forEach((q,i)=>{let v=document.querySelector('[name=tf'+i+']:checked').value==='true',ok=v===q[1];if(ok)score+=2;document.getElementById('tfbox'+i).classList.add(ok?'correct':'wrong');review+='<p>'+(i+1)+'. '+(ok?'නිවැරදියි':'වැරදියි')+' — නිවැරදි පිළිතුර: '+(q[1]?'✓ නිවැරදියි':'✗ වැරදියි')+'</p>'});
+matchQ.forEach((q,i)=>{let v=Number(document.querySelector('[name=match'+i+']').value),ok=v===q[2];if(ok)score+=2;document.getElementById('mbox'+i).classList.add(ok?'correct':'wrong');review+='<p>ගැළපීම '+(i+1)+': '+(ok?'නිවැරදියි':'වැරදියි')+' — නිවැරදි පිළිතුර: '+q[2]+'. '+q[1]+'</p>'});
+mcq.forEach((q,i)=>{let v=Number(document.querySelector('[name=mc'+i+']:checked').value),ok=v===q[2];if(ok)score+=2;document.getElementById('mcbox'+i).classList.add(ok?'correct':'wrong');review+='<p>'+(i+1)+'. '+(ok?'නිවැරදියි':'වැරදියි')+' — නිවැරදි පිළිතුර: '+String.fromCharCode(105+q[2])+'. '+q[1][q[2]]+'</p>'});
+document.getElementById('score').textContent=score+' / 40';document.getElementById('feedback').textContent=(document.getElementById('student').value||'ශිෂ්‍යයා')+', ඔබේ I කොටසේ ප්‍රතිඵලය මෙන්න.';document.getElementById('review').innerHTML=review;document.getElementById('result').style.display='block';document.getElementById('result').scrollIntoView({behavior:'smooth'});});
+</script></body></html>
