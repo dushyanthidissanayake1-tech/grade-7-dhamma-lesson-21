@@ -2,7 +2,8 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AR Drawing Studio | Grade 7 Dhamma Lesson 21</title>
 <style>
 :root{--navy:#102c55;--blue:#2460a8;--gold:#e8b64b;--bg:#f2f6fc;--ink:#182943;--muted:#62748d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,Arial,sans-serif}header{background:linear-gradient(120deg,#173b70,#397ac5);color:white;padding:20px;text-align:center}header a{color:white}main{max-width:1100px;margin:22px auto;padding:0 15px}.intro,.panel{background:white;border-radius:17px;padding:18px;margin-bottom:16px;box-shadow:0 6px 22px #15345c12}.intro h1{margin:0 0 8px;font-size:clamp(26px,5vw,40px)}.intro p,.muted{color:var(--muted);line-height:1.6}.grid{display:grid;grid-template-columns:280px 1fr;gap:16px}.templates{display:grid;grid-template-columns:1fr 1fr;gap:8px}.template{background:#f4f7fc;border:1px solid #d8e2f0;border-radius:12px;padding:9px;cursor:pointer;text-align:left;color:var(--ink)}.template.active{border:2px solid #2460a8}.thumb{height:64px;display:grid;place-items:center;font-size:32px}.template small{color:var(--muted)}h2{font-size:18px;color:var(--navy);margin:0 0 12px}.control{margin-top:14px}.control label{display:flex;justify-content:space-between;color:var(--muted)}input[type=range]{width:100%;accent-color:var(--blue)}.stage{height:420px;background:#071321;border-radius:14px;position:relative;overflow:hidden;display:grid;place-items:center}#camera{position:absolute;width:100%;height:100%;object-fit:cover;display:none}#guide{position:absolute;width:70%;max-height:90%;object-fit:contain;opacity:.55;touch-action:none;cursor:move;filter:drop-shadow(0 3px 8px #0008)}.hint{position:absolute;bottom:10px;left:10px;background:#06101dcc;color:white;border-radius:8px;padding:7px;font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}button,.upload{background:var(--blue);color:white;border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}button.alt,.upload.alt{background:#e8eef7;color:var(--ink)}.canvaswrap{background:#fff;border:1px solid #d7e0ec;border-radius:12px;overflow:hidden}canvas{display:block;width:100%;height:300px;touch-action:none;cursor:crosshair}.colors{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.swatch{width:27px;height:27px;border-radius:50%;border:2px solid #aaa;cursor:pointer;padding:0}.muted{font-size:12px}@media(max-width:760px){.grid{grid-template-columns:1fr}.stage{height:350px}}
-</style></head><body>
+</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
 <header><b>GRADE 7 DHAMMA SCHOOL • CREATIVE CORNER</b><p><a href="index.html">← Back to Lesson 21</a></p></header>
 <main><section class="intro"><h1>✏️ AR Drawing Studio</h1><p>Pick a drawing guide, show it over your camera view, and trace it on paper. You can also draw directly on the screen and save your artwork.</p></section>
 <div class="grid"><aside class="panel"><h2>1. Choose a guide</h2><div class="templates" id="templates">
@@ -17,7 +18,15 @@
 <p class="muted">Camera tracing is a movable screen overlay, not automatic AR surface tracking. Camera access needs HTTPS and permission.</p></aside>
 <section class="panel"><h2>2. Camera tracing</h2><div class="stage" id="stage"><video id="camera" autoplay playsinline muted></video><img id="guide" alt="Drawing guide"><div class="hint" id="hint">Choose a guide, then start the camera.</div></div>
 <div class="actions"><button id="start">Start camera</button><button class="alt" id="stop">Stop camera</button><label class="upload alt">Upload guide <input id="upload" type="file" accept="image/*" hidden></label><button class="alt" id="flip">Flip camera</button></div>
-<h2 style="margin-top:24px">3. Draw on the canvas</h2><div class="canvaswrap"><canvas id="art" width="1000" height="520"></canvas></div><div class="actions"><button class="alt" id="clear">Clear canvas</button><button id="save">Save drawing</button></div><p class="muted">Move the guide by dragging it over the camera. Use the opacity and size controls to line it up with your paper.</p></section></div></main>
+<h2 style="margin-top:24px">3. Draw on the canvas</h2><div class="canvaswrap"><canvas id="art" width="1000" height="520"></canvas></div><div class="actions"><button class="alt" id="clear">Clear canvas</button><button id="save">Save drawing</button></div><p class="muted">Move the guide by dragging it over the camera. Use the opacity and size controls to line it up with your paper.</p></section></div>
+<section class="panel" id="autoAR">
+<h2>4. Automatic AR surface tracking</h2>
+<p class="muted">Place your chosen drawing guide on a detected real-world surface. The AR camera tracking keeps the guide fixed in that position as you move your phone.</p>
+<div class="actions"><button id="autoStart">Start automatic AR</button><button class="alt" id="autoStop">Exit AR</button></div>
+<p id="arStatus" class="muted" role="status">Ready. Works only on HTTPS in a browser/device that supports WebXR immersive AR and hit testing.</p>
+<p class="muted">How to use: Start AR, slowly point the camera at a well-lit flat surface, wait for the placement ring, then tap the screen to place the guide. Tap again to reposition it.</p>
+</section>
+</main>
 <script>
 const designs={
 hero:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600"><g fill="none" stroke="#18324f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M250 50 310 105 365 120 340 205 360 300 420 365 365 410 315 350 310 520 250 560 190 520 185 350 135 410 80 365 140 300 160 205 135 120 190 105Z"/><path d="M185 175Q250 125 315 175L300 250 250 280 200 250Z M205 205l30 8m60-8-30 8m-35 45h40M180 350l70 45 70-45"/></g></svg>',
@@ -35,4 +44,98 @@ let drag=false,offX=0,offY=0;guide.onpointerdown=e=>{drag=true;guide.setPointerC
 const canvas=document.getElementById('art'),ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);let ink='#111827',drawing=false;document.querySelectorAll('.swatch').forEach(b=>b.onclick=()=>ink=b.dataset.color);
 function pos(e){let r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}canvas.onpointerdown=e=>{drawing=true;canvas.setPointerCapture(e.pointerId);ctx.beginPath();ctx.moveTo(...pos(e))};canvas.onpointermove=e=>{if(!drawing)return;ctx.lineTo(...pos(e));ctx.strokeStyle=ink;ctx.lineWidth=Number(brush.value)*2;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke()};canvas.onpointerup=canvas.onpointercancel=()=>drawing=false;
 clear.onclick=()=>{ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height)};save.onclick=()=>{let a=document.createElement('a');a.download='lesson-21-artwork.png';a.href=canvas.toDataURL('image/png');a.click()};window.addEventListener('pagehide',stopCam);
-</script></body></html>
+</script>
+<script type="module">
+import * as THREE from 'three';
+const startButton=document.getElementById('autoStart');
+const stopButton=document.getElementById('autoStop');
+const statusEl=document.getElementById('arStatus');
+let renderer=null,session=null,hitSource=null,reticle=null,lastHit=null,placedGroup=null;
+function status(message){statusEl.textContent=message;}
+async function stopAR(){
+  if(session){const active=session;session=null;try{await active.end();}catch(e){}}
+  if(renderer){renderer.setAnimationLoop(null);if(renderer.domElement.parentNode)renderer.domElement.remove();renderer.dispose();renderer=null;}
+  hitSource=null;lastHit=null;reticle=null;placedGroup=null;
+  document.body.classList.remove('ar-running');
+  status('AR session ended. You can start it again whenever you are ready.');
+}
+async function startAR(){
+  if(!navigator.xr){status('This browser does not provide WebXR. Try a supported Android browser on an AR-compatible device.');return;}
+  startButton.disabled=true;status('Checking AR support…');
+  try{
+    const supported=await navigator.xr.isSessionSupported('immersive-ar');
+    if(!supported){status('This device/browser does not support immersive AR. The regular camera overlay and drawing canvas are still available.');return;}
+    renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+    renderer.setSize(window.innerWidth,window.innerHeight);
+    renderer.xr.enabled=true;
+    renderer.xr.setReferenceSpaceType('local');
+    renderer.domElement.id='webxrCanvas';
+    renderer.domElement.style.cssText='position:fixed;inset:0;width:100%;height:100%;z-index:10000;pointer-events:none';
+    document.body.appendChild(renderer.domElement);
+    const scene=new THREE.Scene();
+    const camera=new THREE.PerspectiveCamera();
+    const ring=new THREE.Mesh(new THREE.RingGeometry(.065,.085,32),new THREE.MeshBasicMaterial({color:0x38f0c5,side:THREE.DoubleSide}));
+    ring.rotation.x=-Math.PI/2;
+    reticle=new THREE.Group();reticle.matrixAutoUpdate=false;reticle.visible=false;reticle.add(ring);scene.add(reticle);
+    session=await navigator.xr.requestSession('immersive-ar',{
+      requiredFeatures:['hit-test'],
+      optionalFeatures:['dom-overlay','anchors'],
+      domOverlay:{root:document.body}
+    });
+    const activeSession=session;
+    activeSession.addEventListener('end',()=>{
+      if(session===activeSession){
+        session=null;
+        if(renderer){renderer.setAnimationLoop(null);if(renderer.domElement.parentNode)renderer.domElement.remove();renderer.dispose();renderer=null;}
+        hitSource=null;lastHit=null;reticle=null;placedGroup=null;
+        document.body.classList.remove('ar-running');
+        status('AR session ended.');
+      }
+    });
+    await renderer.xr.setSession(activeSession);
+    const viewerSpace=await activeSession.requestReferenceSpace('viewer');
+    const referenceSpace=renderer.xr.getReferenceSpace();
+    hitSource=await activeSession.requestHitTestSource({space:viewerSpace});
+    activeSession.addEventListener('select',()=>{
+      if(!reticle||!reticle.visible)return;
+      if(placedGroup)scene.remove(placedGroup);
+      placedGroup=new THREE.Group();
+      placedGroup.matrixAutoUpdate=false;
+      placedGroup.matrix.copy(reticle.matrix);
+      const texture=new THREE.TextureLoader().load(guide.src,()=>{
+        texture.colorSpace=THREE.SRGBColorSpace;
+        const image=texture.image;
+        const height=.42;
+        const width=height*(image.width/image.height||1);
+        const material=new THREE.MeshBasicMaterial({map:texture,transparent:true,side:THREE.DoubleSide,depthWrite:false});
+        const picture=new THREE.Mesh(new THREE.PlaneGeometry(width,height),material);
+        picture.rotation.x=-Math.PI/2;
+        picture.position.y=.004;
+        placedGroup.add(picture);
+      },undefined,()=>status('Could not load that guide image. Choose another guide or upload a different image.'));
+      scene.add(placedGroup);
+      status('Guide placed. It is now anchored to the tracked real-world position. Tap another surface to move it.');
+    });
+    renderer.setAnimationLoop((time,frame)=>{
+      if(frame&&hitSource&&referenceSpace){
+        const results=frame.getHitTestResults(hitSource);
+        if(results.length){
+          const pose=results[0].getPose(referenceSpace);
+          if(pose){reticle.visible=true;reticle.matrix.fromArray(pose.transform.matrix);lastHit=results[0];}
+        }else{reticle.visible=false;lastHit=null;}
+      }
+      renderer.render(scene,camera);
+    });
+    document.body.classList.add('ar-running');
+    status('AR is running. Move the phone slowly over a well-lit flat surface. Tap the green ring to place your guide.');
+  }catch(error){
+    await stopAR();
+    status('Could not start automatic AR: '+(error&&error.message?error.message:'AR permission or device support is unavailable')+'.');
+  }finally{startButton.disabled=false;}
+}
+startButton.addEventListener('click',startAR);
+stopButton.addEventListener('click',stopAR);
+window.addEventListener('pagehide',()=>{if(session)session.end();});
+</script>
+</body></html>
